@@ -98,3 +98,32 @@ def test_real_map_endpoints_work_without_demo_database():
         assert client.get(nearby_url, params={"level":"primary"}).json()["items"] == []
         assert client.get(url, params={"level":"other"}).status_code == 422
         assert client.get("/api/v1/atlas/route/node/0").status_code == 404
+
+
+def test_sector_scope_selects_the_closest_school_instead_of_crossing_to_a_closer_sector():
+    origin = "node/2011143811"  # Douar Al Onsar, in the Taounate sector
+    nearby_url = f"/api/v1/atlas/nearby/{origin}"
+    route_url = f"/api/v1/atlas/route/{origin}"
+    with TestClient(create_app(database="postgresql://unused/unused")) as client:
+        atlas = client.get("/api/v1/atlas").json()
+        sectors = {area["id"] for area in atlas["areas"]}
+        schools = {school["id"]: school for school in atlas["schools"]}
+        assert all(school["area_id"] in sectors for school in schools.values())
+        unrestricted = client.get(route_url, params={"level": "all"}).json()
+        own = client.get(route_url, params={"level": "all", "sector": "same"}).json()
+        assert schools[unrestricted["school_id"]]["name"] == "Douar Broumyine"
+        assert schools[own["school_id"]]["name"] == "Ecole Hay Elamal"
+        assert own["sector_id"] == schools[own["school_id"]]["area_id"] == "node/843853080"
+        assert unrestricted["distance_m"] < own["distance_m"]
+
+        own_list = client.get(nearby_url, params={"sector": "same"}).json()
+        assert own_list["eligible"] == 4
+        assert own_list["items"][0]["school_id"] == own["school_id"]
+        assert all(schools[item["school_id"]]["area_id"] == own["sector_id"] for item in own_list["items"])
+
+        bouadel = client.get(nearby_url, params={"sector": "node/860435190"}).json()
+        assert [item["school_id"] for item in bouadel["items"]] == [unrestricted["school_id"]]
+        empty = client.get(route_url, params={"sector": "node/860435190", "level": "college"}).json()
+        assert empty["reason"] == "no_matching_school"
+        assert empty["reachable"] == 0 and "geometry" not in empty
+        assert client.get(nearby_url, params={"sector": "unknown"}).status_code == 422

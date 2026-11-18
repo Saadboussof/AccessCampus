@@ -7,19 +7,20 @@ import './atlas.css';
 const levels = { all: 'All mapped schools', primary: 'Primary', college: 'Lower secondary', lycee: 'Upper secondary', unknown: 'Level unclassified' };
 const clean = (value) => value.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase().trim();
 
-function Journey({ route, origin, school, closest, reason }) {
-  if (!school || route?.status !== 'ok') return <div className="no-walk"><h3>No mapped walking route</h3>
-    <p>{reason === 'origin_off_network' ? 'This place is beyond the 200 m road matching limit.' : school ? 'A connected walk to this school is unavailable.' : 'Try another school level, distance or search term.'}</p></div>;
+function Journey({ origin, school, closest }) {
+  if (school.status !== 'ok') return <div className="no-walk"><h3>No mapped walking route</h3>
+    <p>{school.reason === 'origin_off_network' ? 'This place is beyond the 200 m road matching limit.' : 'A connected walk to this school is unavailable.'}</p></div>;
   return <section className="journey selected-walk" aria-label="Selected walking route" aria-live="polite">
-    <div><div className="metric-heading">Walking distance</div><div className="walk-metric">{(route.distance_m / 1000).toFixed(2)} <span>km</span></div></div>
+    <div><div className="metric-heading">Walking distance</div><div className="walk-metric">{(school.distance_m / 1000).toFixed(2)} <span>km</span></div></div>
     <ol className="journey-stops"><li><i>A</i><div><small>Starting place</small><strong dir="auto">{origin.name}</strong></div></li>
-      <li><i>B</i><div><small>{closest ? 'Nearest matching school' : 'Selected school'}</small><a href={'https://www.openstreetmap.org/' + school.id} target="_blank" rel="noreferrer" dir="auto">{school.name} ↗</a></div></li></ol>
+      <li><i>B</i><div><small>{closest ? 'Nearest matching school' : 'Selected school'}{school.sectorName && ` · ${school.sectorName}`}</small><a href={'https://www.openstreetmap.org/' + school.id} target="_blank" rel="noreferrer" dir="auto">{school.name} ↗</a></div></li></ol>
   </section>;
 }
 
 function Planner({ catalog }) {
   const [originId, setOriginId] = useState(catalog.default_origin);
   const [area, setArea] = useState('');
+  const [sector, setSector] = useState('');
   const [level, setLevel] = useState('all');
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState('');
@@ -28,16 +29,22 @@ function Planner({ catalog }) {
   const origin = catalog.origins.find(p => p.id === originId);
   const origins = catalog.origins.filter(p => !area || p.area_id === area);
   const base = useResource(endpoint('atlas/basemap'));
-  const resource = useResource(endpoint('atlas/nearby/' + origin.id, {level}));
+  const resource = useResource(endpoint('atlas/nearby/' + origin.id, {level, sector}));
   const byId = useMemo(() => new Map(catalog.schools.map(s => [s.id,s])), [catalog]);
+  const sectorNames = useMemo(() => new Map(catalog.areas.map(a => [a.id, a.name])), [catalog]);
+  const originSector = sectorNames.get(origin.area_id);
+  const schoolSector = sector === 'same' ? originSector : sectorNames.get(sector);
+  const emptyMessage = schoolSector && `No schools in ${schoolSector} match these filters.`;
   const rows = useMemo(() => {
     const needle = clean(query);
     return (resource.data?.items || []).filter(item => withinLimit(item, limit))
       .map(item => {
         const site = byId.get(item.school_id);
-        return {...item, id:site.id, point:site.point, name:site.name, title:site.name, subtitle:levels[site.level], unavailable:'No route'};
+        const sectorName = sectorNames.get(site.area_id);
+        const subtitle = [levels[site.level], sectorName].filter(Boolean).join(' · ');
+        return {...item, id:site.id, point:site.point, name:site.name, title:site.name, subtitle, sectorName, unavailable:'No route'};
       }).filter(row => clean(row.name + ' ' + row.id).includes(needle));
-  }, [resource.data, query, limit, byId]);
+  }, [resource.data, query, limit, byId, sectorNames]);
   const school = rows.find(row => row.id === selectedId) || rows[0];
   const changeOrigin = useCallback(id => {
     const next = catalog.origins.find(p => p.id === id);
@@ -49,15 +56,23 @@ function Planner({ catalog }) {
     <div className="route-side">
       <div className="route-title"><h2>Find schools</h2></div>
       <div className="school-filters">
-        <div className="field"><label htmlFor="route-area">Starting area</label>
+        <div className="field"><label htmlFor="route-area">Starting sector</label>
           <select id="route-area" value={area} onChange={e => {
             const id = e.target.value;
             setArea(id);
             if (id && origin.area_id !== id) { setOriginId(id); setSelected(''); }
-          }}><option value="">All areas</option>{catalog.areas.map(a => <option key={a.id} value={a.id}>{a.name}</option>)}</select></div>
+          }}><option value="">All sectors</option>{catalog.areas.map(a => <option key={a.id} value={a.id}>{a.name}</option>)}</select></div>
         <div className="field"><label htmlFor="route-origin">Starting place</label>
           <select id="route-origin" value={originId} onChange={e => changeOrigin(e.target.value)}>
             {origins.map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</select></div>
+        <div className="field wide"><label htmlFor="school-sector">School sector</label>
+          <select id="school-sector" value={sector} onChange={e => {setSector(e.target.value); setSelected('');}}>
+            <option value="">All sectors</option>
+            <option value="same" disabled={!originSector}>My sector{originSector && ` · ${originSector}`}</option>
+            <optgroup label="Named sectors">
+              {catalog.areas.map(a => <option key={a.id} value={a.id}>{a.name}</option>)}
+            </optgroup>
+          </select></div>
         <div className="field"><label htmlFor="route-level">School level</label>
           <select id="route-level" value={level} onChange={e => {setLevel(e.target.value); setSelected('');}}>
             {['all','primary','college','lycee'].map(v => <option key={v} value={v}>{levels[v]}</option>)}</select></div>
@@ -65,9 +80,11 @@ function Planner({ catalog }) {
         <div className="field wide"><label htmlFor="atlas-query">School search</label>
           <input type="search" id="atlas-query" value={query} placeholder="Name or map ID" onChange={e => setQuery(e.target.value)}/></div>
       </div>
-      <SchoolResults rows={rows} selectedId={school?.id} onSelect={setSelected} loading={!resource.data} error={resource.error} measure="Walking distance"/>
+      <SchoolResults rows={rows} selectedId={school?.id} onSelect={setSelected} loading={!resource.data}
+        error={resource.error} measure="Walking distance" emptyMessage={emptyMessage}/>
       <details className="coverage"><summary>Coverage &amp; method</summary>
-        <p>{catalog.origins.length} starting places and {catalog.schools.length} school sites in the local OSM extract of {snapshot}. Starting areas group places by the nearest named center. Walking distances follow connected roads between road access points. School levels and entrances need field confirmation.</p>
+        <p>{catalog.origins.length} starting places and {catalog.schools.length} school sites in the local OSM extract of {snapshot}. Sectors group places and schools by the nearest named center. Official school catchments require separate data.</p>
+        <p>The sector filter applies to the school location. Walking routes may cross sectors. School levels and entrances need field confirmation.</p>
         {school?.status === 'ok' && <p>Road access points lie {school.origin_offset_m} m from the origin marker and {school.school_offset_m} m from the school marker.</p>}
       </details>
     </div>
@@ -77,7 +94,7 @@ function Planner({ catalog }) {
       <div className="atlas-legend"><span><i className="route-swatch"/>Selected walk</span><span><i className="school-swatch"/>School</span>
         <label className="all-lines"><input type="checkbox" checked={showAll} onChange={e=>setShowAll(e.target.checked)}/>Show all routes</label></div>
       {base.error && <p className="atlas-status" role="alert">Local basemap unavailable. Select Street map to load online tiles.</p>}
-      {resource.data && <Journey route={school} origin={origin} school={school} closest={school === rows[0]} reason={resource.data.reason}/>}
+      {school && <Journey origin={origin} school={school} closest={school === rows[0]}/>}
     </div>
   </section>;
 }

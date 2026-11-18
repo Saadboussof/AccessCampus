@@ -57,11 +57,40 @@ test('lists every matching school and updates the route, distance limit and orig
   await page.getByLabel('School search').fill('al wahda');
   await expect(rows).toHaveCount(1);
   await expect(page.locator('path.alternate-walk')).toHaveCount(0);
-  await page.getByLabel('Starting area').selectOption({label:'Bouadel'});
+  await page.getByLabel('Starting sector').selectOption({label:'Bouadel'});
   await expect(page.getByLabel('Starting place',{exact:true})).toHaveValue('node/860435190');
   await expect(rows).toHaveCount(0);
   await expect(page.locator('path.walking-path')).toHaveCount(0);
   await page.getByLabel('Maximum distance').selectOption('');
   await expect(rows).toHaveCount(1);
   await expect(page.locator('path.walking-path')).toBeVisible();
+});
+
+test('restricts schools and map lines to the chosen sector', async ({page}) => {
+  await page.goto('/');
+  const schools = page.getByRole('region', {name: 'Nearby schools'});
+  const rows = schools.getByRole('button');
+  const sector = page.getByLabel('School sector', {exact: true});
+  const route = page.getByRole('region', {name: 'Selected walking route'});
+  await page.getByLabel('Starting place', {exact: true}).selectOption({label: 'Douar Al Onsar'});
+  await expect(rows.first()).toContainText('Douar Broumyine');
+  await expect(rows.first()).toContainText('Bouadel');
+  await sector.selectOption({label: 'My sector · Taounate'});
+  await expect(rows).toHaveCount(4);
+  await expect(rows.first()).toContainText('Ecole Hay Elamal');
+  await expect(route).toContainText('9.41 km');
+  await page.getByLabel('Show all routes').check();
+  await expect(page.locator('path.alternate-walk')).toHaveCount(3);
+
+  await page.getByLabel('Starting sector').selectOption({label: 'Bouadel'});
+  await expect(sector.locator('option:checked')).toHaveText('My sector · Bouadel');
+  await expect(rows).toHaveCount(1);
+  await expect(rows.first()).toContainText('Douar Broumyine');
+  await page.getByLabel('School level').selectOption('college');
+  await expect(schools.getByRole('status')).toHaveText('No schools in Bouadel match these filters.');
+  await expect(page.locator('path.walking-path, path.alternate-walk')).toHaveCount(0);
+
+  await sector.selectOption({label: 'Taounate'});
+  await expect(rows).toHaveCount(2);
+  await expect(route).toContainText('Taounate');
 });

@@ -16,7 +16,9 @@ With Docker Desktop running, open PowerShell in this folder and run:
 docker compose up --build -d --wait
 ```
 
-Open the [school route planner](http://127.0.0.1:8000/). Choose a starting place to see all six mapped schools ranked by walking distance. Select a row or school marker to draw its route. Filter by school level, name, or maximum distance. **Show all routes** overlays matching alternatives. The seven named starting areas group places by proximity and allow searches across area boundaries. **Terrain** uses a bundled geographic basemap and elevation relief. **Street map** loads standard OpenStreetMap tiles online. **Fit route** brings the endpoints back into view. The [demo analysis](http://127.0.0.1:8000/?view=demo) opens the seven-sector PostGIS workspace. Choose a demo origin to rank schools by straight-line distance, or open **Sector comparison** for side-by-side indicators. [Interactive API docs](http://127.0.0.1:8000/docs).
+Open the [school route planner](http://127.0.0.1:8000/). Choose a starting place, then set **School sector** to **My sector**, **All sectors**, or one of the seven named sectors. The planner ranks matching schools by walking distance. Select a row or school marker to draw its route. Filter further by school level, name, or maximum distance. **Show all routes** overlays matching alternatives. **Terrain** uses a bundled geographic basemap and elevation relief. **Street map** loads standard OpenStreetMap tiles online. **Fit route** brings the endpoints back into view. The [demo analysis](http://127.0.0.1:8000/?view=demo) opens the seven-sector PostGIS workspace. Choose a demo origin to rank schools by straight-line distance, or open **Sector comparison** for side-by-side indicators. [Interactive API docs](http://127.0.0.1:8000/docs).
+
+The named sectors are Aïn Aïcha, Aïn Maatouf, Aïn Mediouna, Bni Oulid, Bouadel, Bouhouda, and Taounate. The atlas assigns each school and starting place to its nearest sector center. Official school catchments require separate data. The filter applies to school locations, and routes may cross sectors along the walking network.
 
 The first build downloads dependencies. The default terrain map and walking routes then run offline. Use `docker compose logs app db` to diagnose startup and `docker compose down` to stop the services while retaining the local database.
 
@@ -168,7 +170,7 @@ The planner measures approximate horizontal walking-network length using a local
 
 ## 7. Implemented API and website
 
-The geographic planner uses `GET /api/v1/atlas` for the catalog, `/api/v1/atlas/basemap` and `/api/v1/atlas/relief` for cartography, and `/api/v1/atlas/nearby/node/{osm_id}?level=all` for the ranked school and geometry pairs. The singular `/route/` endpoint serves the closest match. The demo analysis uses the following batch-scoped endpoints. GeoJSON uses longitude followed by latitude.
+The geographic planner uses `GET /api/v1/atlas` for the catalog, `/api/v1/atlas/basemap` and `/api/v1/atlas/relief` for cartography, and `/api/v1/atlas/nearby/node/{osm_id}?level=all` for the ranked school and geometry pairs. The singular `/route/` endpoint serves the closest match. Both endpoints accept `sector=same` for the origin's sector or a named sector's OSM ID such as `sector=node%2F843853080` for Taounate. The demo analysis uses the following batch-scoped endpoints. GeoJSON uses longitude followed by latitude.
 
 | Route | Expected response |
 | --- | --- |

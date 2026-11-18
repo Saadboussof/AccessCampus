@@ -10,7 +10,7 @@ from pipeline.walking import RoadNetwork, blocks_foot, directions, metres, route
 from pipeline.osm_extract import BOUNDS, capture, elements
 
 ROOT = Path(__file__).resolve().parents[1]
-# Named OSM places used to group starting points in the picker.
+# Named OSM places used to group both starting points and schools into sectors.
 AREA_CENTERS = {"node/843853080", "node/1944771661", "node/2011310999", "node/2011311000",
                 "node/2011142771", "node/860435190", "node/2011143320"}
 SETTLEMENTS = {"town", "village", "hamlet", "suburb", "neighbourhood", "quarter"}
@@ -128,7 +128,7 @@ def build(source, output):
     origins.sort(key=lambda p: (p["name"].casefold(), p["id"]))
     schools.sort(key=lambda p: (p["name"].casefold(), p["id"]))
     areas = [p for p in origins if p["id"] in AREA_CENTERS]
-    for place in origins:
+    for place in origins + schools:
         place["area_id"] = min(areas, key=lambda a: (metres(place["point"], a["point"]), a["id"]))["id"] if areas else None
     network = RoadNetwork(coords, edges)
     anchors = {p["id"]: network.attach(p["point"]) for p in origins + schools}
