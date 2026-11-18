@@ -1,175 +1,93 @@
-# AccessCampus | Project structure and data flow
+# AccessCampus project structure
 
-Start with the [README](README.md) for the pilot scope, sources, metrics, and implementation plan. This guide explains the files you can use today and where the database, API, and website will fit.
+AccessCampus answers two related questions. **Route planner** shows how far someone can walk from a mapped settlement to each mapped school through the Taounate road network. **Demo analysis** lets a planner vary sectors, origins, and school levels in a controlled synthetic scenario. Open either workspace from the top navigation. [Startup, sources and test commands](README.md).
 
-## 1. What works today
+## Follow a search
 
-The project has two working data flows. The first extracts official rural population records for four communes from Morocco's 2024 census. The second creates a fictional map and calculates sample school proximity and density. The two flows use the same project commune IDs so they can follow a common data model. The generated origins, schools, boundaries, and measures are a separate scenario.
+| Step | Route planner | Demo analysis |
+| --- | --- | --- |
+| Choose the spot | Pick a starting area and settlement or click a place label on the terrain map. The seven area centers group the 33 origins by geographic proximity. | Choose a starting sector and one of its sample points or click a point on the map. A separate school-sector filter allows cross-sector searches. |
+| Find nearby schools | The API reads the precomputed walks for the origin. The UI filters by level, name or OSM ID, and maximum walking distance. | PostGIS computes spheroidal distances from the selected origin to matching school points in the same batch. The UI applies the maximum straight-line distance. |
+| Inspect the map | Reachable schools appear in walking-distance order. Select a row or marker for its solid blue road route. **Show all routes** draws the other matching walks as dashed lines. | Measured schools appear in straight-line distance order. Select a row or marker to highlight its link. **Show all links** adds links to the other mapped results. **Fit sectors** restores the overview. |
+| Inspect coverage | Any distance includes sites with no known route at the end of the list. They have no line. Distances exclude marker-to-road offsets. | Any distance includes unlocated catalog records at the end. They can be pinned for comparison. **Sector comparison** compares counts, density, median distance and the illustrative 5 km threshold. |
 
-| What you want to do | Where to start |
-| --- | --- |
-| See the official population and household counts | [Commune totals](data/reference/communes_pilot.json) and [census counts by douar](data/reference/douars_hcp_2024.json) |
-| Inspect the demo map layers | [Origins](data/synthetic/origins.geojson), [schools](data/synthetic/schools.geojson), and [territories](data/synthetic/territories.geojson) in QGIS |
-| Find the closest school for a demo origin | [Proximity results](data/synthetic/proximity_demo.json) |
-| Compare demo sectors by school cycle | [Indicators](data/synthetic/indicators_demo.json) |
-| Trace a result or reproduce a file | [File relationships](#3-what-each-file-does) and [how-to commands](#6-inspect-regenerate-and-validate) |
-| Start implementing the application | [Planned components](#7-how-the-application-will-work) |
+An empty search clears old lines. A finite distance limit includes only schools with a measured distance within the limit. An area's role in the geographic planner is to narrow the **starting places**. Its label carries no administrative boundary claim.
 
-## 2. Complete directory tree
+## Directory map
 
-```text
+~~~text
 AccessCampus/
-├── README.md                         Scope, research, metrics, and build plan
-├── PROJECT_STRUCTURE.md              This file-by-file guide
-├── .gitignore                        Excludes raw sources and local tooling files
+├── api/                  HTTP endpoints, database connection and dashboard hosting
+├── pipeline/             OSM ingestion, network routing, terrain and demo batch loading
+├── scripts/              Generate fixtures, extract census data and validate inputs
+├── sql/                  Versioned PostGIS tables, spatial queries and indicators
 ├── data/
-│   ├── raw/
-│   │   ├── .gitkeep                  Keeps the raw folder in Git
-│   │   └── hcp/
-│   │       └── douars_rgph2024.xlsx   Original national census workbook
-│   ├── reference/
-│   │   ├── communes_pilot.json        Four sourced commune records
-│   │   ├── douars_seed.json           Ten named places to match or locate
-│   │   ├── douars_hcp_2024.json        119 extracted census rows
-│   │   └── hcp_extract_manifest.json  Workbook and extract provenance
-│   └── synthetic/
-│       ├── territories.geojson       Four fictional sector polygons
-│       ├── origins.geojson            60 fictional starting locations
-│       ├── schools.geojson            18 fictional school records
-│       ├── proximity_demo.json       120 distance results
-│       ├── indicators_demo.json      Eight sector × cycle summaries
-│       ├── quality_cases.json        Sample inputs and expected outcomes
-│       └── manifest.json             Demo version, counts, and fingerprints
-├── scripts/
-│   ├── extract_hcp_douars.py          XLSX → official pilot extract and manifest
-│   ├── generate_demo.py              Fixed seed → synthetic data and manifest
-│   └── validate_data.py              Checks delivered inputs and outputs
-├── sql/                             Planned PostgreSQL/PostGIS schema and queries
-├── pipeline/                        Planned import and publication workflow
-├── api/                             Planned FastAPI service
-├── web/                             Planned website and map
-└── tests/                           Planned automated application tests
-```
+│   ├── atlas/            Geographic catalog, vector map, relief and walking results
+│   ├── synthetic/        Generated seven-sector demo and integrity manifest
+│   ├── reference/        Official population extract and sourced place names
+│   └── raw/              Local source cache and bundled original HCP workbook
+├── web/
+│   ├── src/
+│   │   ├── App.jsx       Workspace navigation
+│   │   ├── demo/         Demo exploration, controls and comparisons
+│   │   └── search/       Ranked results and distance filtering shared by both pages
+│   └── e2e/              Browser tests for both workspaces
+├── tests/                Python unit, API and database tests
+└── .github/workflows/    Continuous integration
+~~~
 
-The final five directories are scaffolding for future implementation. Plain JSON holds tabular records and metadata. GeoJSON wraps geometries and attributes for mapping tools. A manifest records which inputs or outputs belong to a particular version and fingerprints them with SHA-256.
+## Geographic data and routes
 
-## 3. What each file does
-
-| File | What it contains | What reads it or what it produces |
+| Producer | Stored output or input | Consumer |
 | --- | --- | --- |
-| [README.md](README.md) | Project scope, sources, metric definitions, architecture, and milestones. | Links here for file relationships. Also points to the [original requirements PDF](../AccessCampus_Cahier_des_Charges.pdf) in the parent folder. |
-| [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md) | Directory tree, file contracts, joins, and examples. | Use alongside the README when inspecting, running, or extending the project. |
-| [.gitignore](.gitignore) | Excludes contents of `data/raw/` except the placeholder, along with local environments, caches, and Node dependencies. | Git interprets these patterns. The local raw workbook remains available to the extractor. |
-| [data/raw/.gitkeep](data/raw/.gitkeep) | Empty placeholder file. | Lets a Git copy retain the raw directory. |
-| [douars_rgph2024.xlsx](data/raw/hcp/douars_rgph2024.xlsx) | HCP's national workbook for rural settlements. The relevant tab is `خصائص السكان` and the extractor reads columns A through J. | Input to `extract_hcp_douars.py`. Its hash is recorded in the HCP manifest and checked by the validator when the workbook is present. |
-| [communes_pilot.json](data/reference/communes_pilot.json) | Four real communes with internal IDs, population and household counts, and source references. | The validator uses its IDs to verify the keys in the demo and the seed place names. Use `id` to look up a reference commune from a `commune_id`. |
-| [douars_seed.json](data/reference/douars_seed.json) | Ten real place names found in local public documents. Coordinates and population are unset. | Input for manual matching and field review. The validator checks the commune references and that the missing values remain explicit. |
-| [douars_hcp_2024.json](data/reference/douars_hcp_2024.json) | 119 census records with `hcp_douar_code`, `commune_id`, Arabic names, counts, and workbook row numbers. | Produced by `extract_hcp_douars.py`. The validator checks the hash, keys, counts, and source flags. Use it to match reviewed place names and look up official population. |
-| [hcp_extract_manifest.json](data/reference/hcp_extract_manifest.json) | Source URL, workbook path, sheet, range, census date, source and output hashes, and counts by commune. | Produced with the census extract. The validator uses it to verify that the workbook and extract match the recorded fingerprints. |
-| [territories.geojson](data/synthetic/territories.geojson) | Four fictional rectangular sectors with IDs and areas. | Generated by `generate_demo.py`. Supplies the polygon layer and the denominator for demo school density. The validator checks that mapped points sit inside their assigned sectors. |
-| [origins.geojson](data/synthetic/origins.geojson) | 60 fictional points and optional simulated population values. | Generated by `generate_demo.py`. Provides the origins for the distance calculation and their sector membership for grouping results. |
-| [schools.geojson](data/synthetic/schools.geojson) | 18 school records with IDs and cycles, including two with `geometry: null`. | Generated by `generate_demo.py`. All 18 can be used for catalog counts. Only the 16 with points are distance candidates and map markers. |
-| [proximity_demo.json](data/synthetic/proximity_demo.json) | 120 rows containing an origin, school cycle, closest school ID, distance in meters, and threshold status. | Generated from the in-memory origin and school records. Its rows contribute to the demo summaries and can drive an origin detail panel. |
-| [indicators_demo.json](data/synthetic/indicators_demo.json) | Eight summaries for four sectors × two cycles, with school counts, density, median distance, and threshold counts. | Generated from territories, schools, origins, and proximity records. Designed to feed comparison tables and charts. |
-| [quality_cases.json](data/synthetic/quality_cases.json) | Examples for future tests, including duplicate IDs, swapped coordinate axes, exactly 5,000 m, and absent destinations. | Generated alongside the demo. The validator checks its hash through the manifest. Implemented tests will run the scenarios against application logic. |
-| [manifest.json](data/synthetic/manifest.json) | Demo batch ID, random seed, record counts, and hashes of the six demo payload files. | Generated after the demo data. The validator verifies the fingerprints and declared counts. |
-| [extract_hcp_douars.py](scripts/extract_hcp_douars.py) | A local extractor using `openpyxl`. Checks the source headers, filters by province and district/commune, and preserves IDs as text. | Reads the workbook. Writes the census JSON and its manifest. It embeds the four pilot ID mappings in the script. |
-| [generate_demo.py](scripts/generate_demo.py) | A standard-library Python script with a fixed random seed and four fictional sector anchors. | Generates all seven synthetic files. It calculates from the records it creates in memory and takes no HCP input. |
-| [validate_data.py](scripts/validate_data.py) | Read-only checks for hashes, counts, IDs, geometry assignment, cycle links, threshold flags, and census metadata. | Reads both manifests and the delivered data. Prints a pass or raises an error. Geometry checks apply to the demo polygons and points. |
+| [osm_extract.py](pipeline/osm_extract.py) | Five OSM XML map windows in a local cache. Checks coverage, records source URLs and hashes, and merges duplicate OSM IDs across windows. | [build_atlas.py](pipeline/build_atlas.py) reads coordinates, ways, tags, named places and school footprints. |
+| [build_atlas.py](pipeline/build_atlas.py) | [catalog.json](data/atlas/catalog.json) contains original OSM IDs, points, school levels, seven named area centers, source metadata and snapshot date. [basemap.json.gz](data/atlas/basemap.json.gz) contains roads, water, buildings and land cover. | [atlas.py](api/atlas.py) serves both files. [streetAtlas.js](web/src/streetAtlas.js) renders vector features and place labels into Leaflet tiles. |
+| [walking.py](pipeline/walking.py) | Places and schools attach to eligible road segments within 200 m. Dijkstra's algorithm finds paths over shared road nodes. [routes.json.gz](data/atlas/routes.json.gz) records an ordered result per school for every origin, including an explicit status when disconnected. | [atlas.py](api/atlas.py) returns all eligible results at `/api/v1/atlas/nearby/node/{id}`. The existing `/api/v1/atlas/route/node/{id}` returns the nearest result for a level. |
+| [build_relief.py](pipeline/build_relief.py) | [relief.png](data/atlas/relief.png) contains the hillshade generated from 12 public Mapzen elevation tiles. NumPy and Pillow are required only for terrain regeneration. | [RouteMap.jsx](web/src/RouteMap.jsx) places it over the georeferenced basemap. Street map mode loads online OSM tiles; if they fail the map returns to local terrain. |
 
-## 4. How the records connect
+For example, Zrizer has OSM ID `node/1811027592`. Selecting **Lower secondary** requests `/api/v1/atlas/nearby/node/1811027592?level=college`. The results include Lycée Collégial Al Wahda at 6.84 km and Collége Ennahda at 7.57 km. The UI joins each result's `school_id` to the catalog and draws the geometry belonging to the selected row.
 
-```mermaid
-flowchart TD
-    XLSX["Raw HCP workbook"] --> EX["extract_hcp_douars.py"]
-    EX --> HCP["119 HCP records + extract manifest"]
-    REF["Four commune IDs + seed place names"] --> V["validate_data.py"]
-    HCP --> V
-    GEN["generate_demo.py + fixed seed"] --> GEO["Fictional sectors, origins, schools"]
-    GEO --> PROX["Closest school by origin and cycle"]
-    PROX --> IND["Indicators by sector and cycle"]
-    GEO --> IND
-    GEO --> M["Demo manifest"]
-    PROX --> M
-    IND --> M
-    QA["Generated quality cases"] --> M
-    M --> V
-```
+To rebuild the atlas, run the following commands from the project root. Empty cache directories cause fresh downloads. For exact historical reproduction use the XML files matching the hashes in the catalog.
 
-A **join** matches records using a shared key. In a GeoJSON FeatureCollection, the matching IDs live under `features[].properties`. Coordinates live under `features[].geometry`, in longitude–latitude order.
+~~~powershell
+python -m pipeline.build_atlas data/raw/osm
+python -m pip install numpy Pillow
+python -m pipeline.build_relief data/raw/elevation
+docker compose up --build -d --wait
+~~~
 
-| To connect | Match these fields |
+## Synthetic demo and PostGIS
+
+The current batch is `demo-taounate-v2`. It includes seven fictional sectors, 105 starting points and 30 catalog schools, including two without coordinates. Sectors 5–7 are Northwest, North-central and Southeast. Each adds 15 origins and four mapped schools. The original IDs in sectors 1–4 remain stable across batches.
+
+| Files | Responsibilities and relationships |
 | --- | --- |
-| A census or seed record to its commune | `record.commune_id` → `communes_pilot[].id` |
-| A demo point to its sector polygon | `point.properties.commune_id` → `territory.properties.id` within the same `lot_id` |
-| A distance result to the origin | `measure.origin_id` → `origin.properties.id` within the same `lot_id` |
-| A distance result to the destination school | `measure.school_id` → `school.properties.id` within the same `lot_id`. The school cycle must also match. |
-| A distance result to a sector summary | Find the origin's sector, then match `lot_id`, `commune_id`, and `cycle` to an indicator row. |
-| A census row back to its source | Use `source_sheet` and `source_row` with the workbook identified in the HCP manifest. |
-| A named seed place to a census row | Review spelling and commune, then record the approved `hcp_douar_code` in a future match table. The seed ID and HCP code are separate identifiers. |
+| [generate_demo.py](scripts/generate_demo.py) | A fixed seed produces [territories](data/synthetic/territories.geojson), [origins](data/synthetic/origins.geojson) and [schools](data/synthetic/schools.geojson). It also writes 210 offline Haversine [proximity results](data/synthetic/proximity_demo.json), 14 [sector indicators](data/synthetic/indicators_demo.json), [quality cases](data/synthetic/quality_cases.json), and the [batch manifest](data/synthetic/manifest.json). |
+| [fixtures.py](pipeline/fixtures.py), [integrity.py](scripts/integrity.py), [validate_data.py](scripts/validate_data.py) | Validate hashes, batch provenance, dimensions, ID relationships and fixture counts. The offline validator also checks census provenance. |
+| [load_demo.py](pipeline/load_demo.py), [schema.sql](sql/schema.sql), [calculate_proximity.sql](sql/calculate_proximity.sql) | Create the schema, load one batch, check spatial containment, calculate each origin's nearest school by cycle and publish the active batch in a transaction. Stored indicators use these nearest-school distances. |
+| [db.py](api/db.py), [main.py](api/main.py) | Open database connections and serve the versioned demo catalog, geographies, proximity and indicators. Passing `origin_id` to the school catalog returns distances to **all** matching sites, ordered by distance then school ID, with unlocated records last. The API also serves the compiled web app. |
 
-The demo uses one measure per `lot_id + origin_id + cycle` and one indicator per `lot_id + commune_id + cycle`. The planned database adds method and scenario to both keys so multiple calculations can coexist. A shared `PILOT-01` key identifies a pilot group. The corresponding demo rectangle is fictional, and real census population is excluded from demo rates.
+A demo join always includes `lot_id`. Within a batch, a point's `commune_id` joins to a sector's `id`, and a proximity row joins `origin_id` and `school_id` to their respective features. For example, `/api/v1/schools?origin_id=SYN-ORI-001&cycle=college&lot_id=demo-taounate-v2` returns the school list behind the demo search. The first mapped result is Demo school 003 at about 2.12 km. Selecting a different school changes the line and distance.
 
-## 5. Follow two records
+## Official references
 
-### Demo example · From an origin to the map and dashboard
+| Files | Relationship |
+| --- | --- |
+| [communes_pilot.json](data/reference/communes_pilot.json) and [douars_seed.json](data/reference/douars_seed.json) | Four sourced commune records and ten candidate place names connected by `commune_id`. The three new synthetic sector IDs are independent of the census. |
+| [extract_hcp_douars.py](scripts/extract_hcp_douars.py) | Reads the bundled census workbook `data/raw/hcp/douars_rgph2024.xlsx` and writes the [119 census rows](data/reference/douars_hcp_2024.json) and their [extraction manifest](data/reference/hcp_extract_manifest.json). Each row retains its HCP code and source sheet/row. For example, the candidate Ferricha row uses code `5310901202010` in source row 7753. Geographic matching requires review. |
 
-1. Open [origins.geojson](data/synthetic/origins.geojson) and find `SYN-ORI-001`. It belongs to sector `PILOT-01` and has point `[-4.619504, 34.51381]`.
-2. Look up `SYN-ORI-001` in [proximity_demo.json](data/synthetic/proximity_demo.json). The closest lower secondary school is `SYN-SCH-003` at about **2,119 m**, inside the 5,000 m demo threshold. The closest upper secondary school is `SYN-SCH-004` at about **5,058 m**, outside the demo threshold.
-3. Use either school ID in [schools.geojson](data/synthetic/schools.geojson) to find its label, geometry, cycle, and coordinate status. Use the origin's sector ID in [territories.geojson](data/synthetic/territories.geojson) to find the polygon.
-4. Open [indicators_demo.json](data/synthetic/indicators_demo.json) and find `PILOT-01` with cycle `college`. The sector has **4 school records**, of which **3 have points**. The summary includes **15 origins**, a median distance of about **2,216 m**, and a density of **6.46 schools per 100 km²**.
-5. The future website can render the polygons and points as map layers, populate the school card from the school record, and display the indicator row in a comparison chart. All results in this example belong to `demo-taounate-v1`.
+## Frontend, runtime and tests
 
-A missing school point affects proximity and map markers but can still contribute to the catalog count. The closest school can lie in a different sector. For example, `PILOT-04` has zero upper secondary schools recorded in the demo and still has an upper secondary proximity result for each origin.
-
-### Census example · From a place name to an official source row
-
-1. Find **Ferricha** in [douars_seed.json](data/reference/douars_seed.json). Its recorded commune is `PILOT-01`, Ain Aicha.
-2. A candidate in the [official extract](data/reference/douars_hcp_2024.json) is `الفريشة` with code `5310901202010`, **857 residents**, and **180 households**. The evidence points to row **7753** of the workbook's `خصائص السكان` tab.
-3. Confirm that the place name and census unit refer to the same settlement and that any field coordinates match the unit. A future match record should preserve the seed ID, the HCP code, the evidence, and the review status. The current extract has `geometry: null`.
-
-## 6. Inspect, regenerate, and validate
-
-Run commands from the project folder in PowerShell. Start with the files already delivered.
-
-```powershell
-python scripts/validate_data.py
-```
-
-Expected output begins with `PASS: demo hashes`. If validation fails, inspect the affected input, output, or hash before regenerating. Use the following command to recreate the demo after changing its scenario or seed. The generator writes to `data/synthetic/`, so keep any experiments you want to preserve in a different folder.
-
-```powershell
-python scripts/generate_demo.py
-python scripts/validate_data.py
-```
-
-To rerun the official extract, keep the workbook at `data/raw/hcp/douars_rgph2024.xlsx` and run the following in your Python environment. The current input yields 46, 21, 20, and 32 rural records for the four pilot communes.
-
-```powershell
-python -m pip install openpyxl
-python scripts/extract_hcp_douars.py
-python scripts/validate_data.py
-```
-
-For visual inspection, add the three GeoJSON layers to QGIS and open the attribute tables. Use the JSON school catalog to inspect the two records with no geometry since they have no markers.
-
-## 7. How the application will work
-
-```text
-Source files → Python pipeline → PostgreSQL with PostGIS → FastAPI → React
-                                 Stores validated data                 Map: Leaflet
-                                 and computed results                  Charts: Plotly
-```
-
-| Planned directory | What to put there | How it connects |
-| --- | --- | --- |
-| `sql/` | Schema migrations, spatial indexes, and queries for distance and density. | Creates the tables the pipeline loads and the published views the API reads. |
-| `pipeline/` | Source adapters, normalization rules, match review, geometry validation, and batch publication. | Reads raw or synthetic files, writes validated tables, calculates metrics, and records rejected rows with reasons. |
-| `api/` | FastAPI routes for batch metadata, school catalogs, GeoJSON points, proximity, and indicators. | Queries published PostGIS views and returns JSON/GeoJSON for one selected batch and filter set. |
-| `web/` | React screens, Leaflet layers, and Plotly charts. | Calls FastAPI. Region, commune, and cycle filters apply to the map, list, and charts together. |
-| `tests/` | Unit tests, pipeline fixtures, API integration tests, and user acceptance scenarios. | Turns examples such as the exact threshold and missing-point cases into executable checks. |
-
-Build one complete path first. Load the demo into PostGIS with its batch ID, expose one origin's proximity and one sector's indicators through the API, and connect both to the web interface. Use the worked demo example as a reference during that first implementation. Then add filtering, search, and comparison.
-
-For the first real batch, obtain vetted public school records and coordinates, representative origin points, and official boundaries. Use the HCP extract as demographic reference. Attach a dated source record and data quality report to the published batch so each result can be traced back to its inputs.
+| Files | Role |
+| --- | --- |
+| [index.html](web/index.html), [main.jsx](web/src/main.jsx), [App.jsx](web/src/App.jsx) | Load the application, mount React, and navigate between the geographic planner at `/` and the demo at `/?view=demo`. |
+| [RoutePlanner.jsx](web/src/RoutePlanner.jsx), [RouteMap.jsx](web/src/RouteMap.jsx) | Own the live search filters, selected destination, map layers and walking route. [data.js](web/src/data.js) formats labels, builds endpoint URLs and prevents stale fetch responses. |
+| [SchoolResults.jsx](web/src/search/SchoolResults.jsx) | Renders the ranked list and maximum-distance control for both workspaces. Each workspace supplies distances and handles selection. |
+| [DemoWorkspace.jsx](web/src/demo/DemoWorkspace.jsx), [Controls.jsx](web/src/demo/Controls.jsx), [MapPanel.jsx](web/src/MapPanel.jsx) | Coordinate the demo's origin, school filters, selected straight-line link and map controls. [Comparisons.jsx](web/src/demo/Comparisons.jsx) renders the sector comparison and pinned schools. |
+| [styles.css](web/src/styles.css), [atlas.css](web/src/atlas.css) | Base styles, responsive search, cartography, results, legends and comparison layouts. |
+| [package.json](web/package.json), [package-lock.json](web/package-lock.json), [build.mjs](web/build.mjs) | Define and lock web dependencies and compile the app into `web/dist`. |
+| [Dockerfile](Dockerfile), [compose.yaml](compose.yaml), [.dockerignore](.dockerignore), [.gitignore](.gitignore) | Build the frontend and API, start PostGIS and the local application, and exclude caches and configure how raw inputs are handled. [.gitkeep](data/raw/.gitkeep) retains the raw folder in Git. |
+| [requirements.txt](requirements.txt), [requirements-dev.txt](requirements-dev.txt), [pyproject.toml](pyproject.toml), [conftest.py](tests/conftest.py) | Runtime and development dependencies, pytest configuration and isolated database schemas for tests. |
+| [test_atlas.py](tests/test_atlas.py), [test_api.py](tests/test_api.py), [test_pipeline.py](tests/test_pipeline.py), [test_fixtures.py](tests/test_fixtures.py) | Validate network distances, access restrictions, school ranking, disconnected cases, fixtures, batch loading and HTTP responses. |
+| [playwright.config.js](web/playwright.config.js), [routes.spec.js](web/e2e/routes.spec.js), [dashboard.spec.js](web/e2e/dashboard.spec.js), [CI workflow](.github/workflows/ci.yml) | Run desktop and mobile workflows, including filtering, selecting alternate lines, online tile fallback and comparing the added sectors. |
 

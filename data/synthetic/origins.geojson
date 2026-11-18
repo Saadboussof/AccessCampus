@@ -14,7 +14,7 @@
         "id": "SYN-ORI-001",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 001",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -36,7 +36,7 @@
         "id": "SYN-ORI-002",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 002",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -58,7 +58,7 @@
         "id": "SYN-ORI-003",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 003",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -80,7 +80,7 @@
         "id": "SYN-ORI-004",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 004",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -102,7 +102,7 @@
         "id": "SYN-ORI-005",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 005",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -124,7 +124,7 @@
         "id": "SYN-ORI-006",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 006",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -146,7 +146,7 @@
         "id": "SYN-ORI-007",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 007",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -168,7 +168,7 @@
         "id": "SYN-ORI-008",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 008",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -190,7 +190,7 @@
         "id": "SYN-ORI-009",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 009",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -212,7 +212,7 @@
         "id": "SYN-ORI-010",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 010",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -234,7 +234,7 @@
         "id": "SYN-ORI-011",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 011",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -256,7 +256,7 @@
         "id": "SYN-ORI-012",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 012",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -278,7 +278,7 @@
         "id": "SYN-ORI-013",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 013",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -300,7 +300,7 @@
         "id": "SYN-ORI-014",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 014",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -322,7 +322,7 @@
         "id": "SYN-ORI-015",
         "commune_id": "PILOT-01",
         "name": "Origine fictive 015",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -344,7 +344,7 @@
         "id": "SYN-ORI-016",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 016",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -366,7 +366,7 @@
         "id": "SYN-ORI-017",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 017",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -388,7 +388,7 @@
         "id": "SYN-ORI-018",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 018",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -410,7 +410,7 @@
         "id": "SYN-ORI-019",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 019",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -432,7 +432,7 @@
         "id": "SYN-ORI-020",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 020",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -454,7 +454,7 @@
         "id": "SYN-ORI-021",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 021",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -476,7 +476,7 @@
         "id": "SYN-ORI-022",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 022",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -498,7 +498,7 @@
         "id": "SYN-ORI-023",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 023",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -520,7 +520,7 @@
         "id": "SYN-ORI-024",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 024",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -542,7 +542,7 @@
         "id": "SYN-ORI-025",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 025",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -564,7 +564,7 @@
         "id": "SYN-ORI-026",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 026",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -586,7 +586,7 @@
         "id": "SYN-ORI-027",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 027",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -608,7 +608,7 @@
         "id": "SYN-ORI-028",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 028",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -630,7 +630,7 @@
         "id": "SYN-ORI-029",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 029",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -652,7 +652,7 @@
         "id": "SYN-ORI-030",
         "commune_id": "PILOT-02",
         "name": "Origine fictive 030",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -674,7 +674,7 @@
         "id": "SYN-ORI-031",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 031",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -696,7 +696,7 @@
         "id": "SYN-ORI-032",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 032",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -718,7 +718,7 @@
         "id": "SYN-ORI-033",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 033",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -740,7 +740,7 @@
         "id": "SYN-ORI-034",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 034",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -762,7 +762,7 @@
         "id": "SYN-ORI-035",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 035",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -784,7 +784,7 @@
         "id": "SYN-ORI-036",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 036",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -806,7 +806,7 @@
         "id": "SYN-ORI-037",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 037",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -828,7 +828,7 @@
         "id": "SYN-ORI-038",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 038",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -850,7 +850,7 @@
         "id": "SYN-ORI-039",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 039",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -872,7 +872,7 @@
         "id": "SYN-ORI-040",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 040",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -894,7 +894,7 @@
         "id": "SYN-ORI-041",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 041",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -916,7 +916,7 @@
         "id": "SYN-ORI-042",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 042",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -938,7 +938,7 @@
         "id": "SYN-ORI-043",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 043",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -960,7 +960,7 @@
         "id": "SYN-ORI-044",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 044",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -982,7 +982,7 @@
         "id": "SYN-ORI-045",
         "commune_id": "PILOT-03",
         "name": "Origine fictive 045",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1004,7 +1004,7 @@
         "id": "SYN-ORI-046",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 046",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1026,7 +1026,7 @@
         "id": "SYN-ORI-047",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 047",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1048,7 +1048,7 @@
         "id": "SYN-ORI-048",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 048",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1070,7 +1070,7 @@
         "id": "SYN-ORI-049",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 049",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1092,7 +1092,7 @@
         "id": "SYN-ORI-050",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 050",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1114,7 +1114,7 @@
         "id": "SYN-ORI-051",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 051",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1136,7 +1136,7 @@
         "id": "SYN-ORI-052",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 052",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1158,7 +1158,7 @@
         "id": "SYN-ORI-053",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 053",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1180,7 +1180,7 @@
         "id": "SYN-ORI-054",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 054",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1202,7 +1202,7 @@
         "id": "SYN-ORI-055",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 055",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1224,7 +1224,7 @@
         "id": "SYN-ORI-056",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 056",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1246,7 +1246,7 @@
         "id": "SYN-ORI-057",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 057",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1268,7 +1268,7 @@
         "id": "SYN-ORI-058",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 058",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1290,7 +1290,7 @@
         "id": "SYN-ORI-059",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 059",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
@@ -1312,11 +1312,1001 @@
         "id": "SYN-ORI-060",
         "commune_id": "PILOT-04",
         "name": "Origine fictive 060",
-        "lot_id": "demo-taounate-v1",
+        "lot_id": "demo-taounate-v2",
         "is_synthetic": true,
         "coordinate_status": "synthetic",
         "source_id": "GEN-DEMO",
         "population_synthetic": 672,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.712413,
+          34.563779
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-061",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 061",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 107,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.682899,
+          34.56118
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-062",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 062",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 365,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.690631,
+          34.548582
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-063",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 063",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 609,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.73504,
+          34.546989
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-064",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 064",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 269,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.712658,
+          34.608926
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-065",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 065",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 501,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.707359,
+          34.574296
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-066",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 066",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 157,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.714697,
+          34.544502
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-067",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 067",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 388,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.675176,
+          34.606544
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-068",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 068",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 323,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.709395,
+          34.593873
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-069",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 069",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 778,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.709354,
+          34.56489
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-070",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 070",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 663,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.723365,
+          34.609173
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-071",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 071",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 824,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.695715,
+          34.57887
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-072",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 072",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 146,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.716629,
+          34.583606
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-073",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 073",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 699,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.747856,
+          34.60477
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-074",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 074",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 594,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.693393,
+          34.606658
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-075",
+        "commune_id": "DEMO-05",
+        "name": "Origine fictive 075",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 260,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.60702,
+          34.616586
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-076",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 076",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 789,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.59772,
+          34.6039
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-077",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 077",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 716,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.537001,
+          34.590879
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-078",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 078",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 655,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.601029,
+          34.569586
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-079",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 079",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 887,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.551923,
+          34.579989
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-080",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 080",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 360,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.584658,
+          34.586139
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-081",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 081",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 878,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.543016,
+          34.595322
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-082",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 082",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 365,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5865,
+          34.560273
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-083",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 083",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 673,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.59837,
+          34.619582
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-084",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 084",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 344,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.546102,
+          34.600758
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-085",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 085",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 578,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.534376,
+          34.571228
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-086",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 086",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 285,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.538231,
+          34.575329
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-087",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 087",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 102,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.540671,
+          34.610598
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-088",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 088",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 174,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.579449,
+          34.603469
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-089",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 089",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 848,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.541952,
+          34.57321
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-090",
+        "commune_id": "DEMO-06",
+        "name": "Origine fictive 090",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 534,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.367869,
+          34.404828
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-091",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 091",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 136,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.398628,
+          34.468052
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-092",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 092",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 848,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.37192,
+          34.440534
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-093",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 093",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 628,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.396007,
+          34.466935
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-094",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 094",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 711,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.382877,
+          34.425176
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-095",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 095",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 272,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.407823,
+          34.45068
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-096",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 096",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 685,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.377477,
+          34.404707
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-097",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 097",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 462,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.345096,
+          34.430851
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-098",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 098",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 782,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.411584,
+          34.461003
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-099",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 099",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 809,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.412027,
+          34.474598
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-100",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 100",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 340,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.349002,
+          34.45435
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-101",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 101",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 251,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.409968,
+          34.427364
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-102",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 102",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 662,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.385616,
+          34.445219
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-103",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 103",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 409,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.385795,
+          34.469617
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-104",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 104",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 313,
+        "population_year": null,
+        "population_status": "synthetic_scenario_not_rgph"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.405579,
+          34.471035
+        ]
+      },
+      "properties": {
+        "id": "SYN-ORI-105",
+        "commune_id": "DEMO-07",
+        "name": "Origine fictive 105",
+        "lot_id": "demo-taounate-v2",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "population_synthetic": 612,
         "population_year": null,
         "population_status": "synthetic_scenario_not_rgph"
       }

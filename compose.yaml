@@ -1,0 +1,35 @@
+name: accesscampus
+services:
+  db:
+    image: postgis/postgis:16-3.5
+    environment:
+      POSTGRES_DB: accesscampus
+      POSTGRES_USER: accesscampus
+      POSTGRES_PASSWORD: accesscampus_dev
+    ports:
+      - "127.0.0.1:${ACCESSCAMPUS_DB_PORT:-55432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U accesscampus -d accesscampus"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - local_db:/var/lib/postgresql/data
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://accesscampus:accesscampus_dev@db:5432/accesscampus
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${ACCESSCAMPUS_PORT:-8000}:8000"
+    command: ["/bin/sh", "-ec", "python -m pipeline.load_demo && exec uvicorn api.main:app --host 0.0.0.0 --port 8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+      start_period: 10s
+volumes:
+  local_db:

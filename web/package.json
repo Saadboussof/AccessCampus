@@ -1,0 +1,19 @@
+{
+  "name": "accesscampus-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs --watch",
+    "build": "node build.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "esbuild": "0.25.12"
+  }
+}

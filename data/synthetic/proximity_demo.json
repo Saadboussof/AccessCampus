@@ -1,6 +1,6 @@
 [
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-001",
     "cycle": "college",
     "school_id": "SYN-SCH-003",
@@ -13,7 +13,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-001",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -26,7 +26,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-002",
     "cycle": "college",
     "school_id": "SYN-SCH-001",
@@ -39,7 +39,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-002",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -52,7 +52,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-003",
     "cycle": "college",
     "school_id": "SYN-SCH-001",
@@ -65,7 +65,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-003",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -78,7 +78,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-004",
     "cycle": "college",
     "school_id": "SYN-SCH-002",
@@ -91,7 +91,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-004",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -104,7 +104,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-005",
     "cycle": "college",
     "school_id": "SYN-SCH-001",
@@ -117,7 +117,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-005",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -130,7 +130,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-006",
     "cycle": "college",
     "school_id": "SYN-SCH-002",
@@ -143,7 +143,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-006",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -156,7 +156,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-007",
     "cycle": "college",
     "school_id": "SYN-SCH-001",
@@ -169,7 +169,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-007",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -182,7 +182,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-008",
     "cycle": "college",
     "school_id": "SYN-SCH-002",
@@ -195,7 +195,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-008",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -208,7 +208,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-009",
     "cycle": "college",
     "school_id": "SYN-SCH-001",
@@ -221,7 +221,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-009",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -234,7 +234,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-010",
     "cycle": "college",
     "school_id": "SYN-SCH-001",
@@ -247,7 +247,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-010",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -260,7 +260,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-011",
     "cycle": "college",
     "school_id": "SYN-SCH-003",
@@ -273,7 +273,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-011",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -286,7 +286,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-012",
     "cycle": "college",
     "school_id": "SYN-SCH-002",
@@ -299,7 +299,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-012",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -312,7 +312,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-013",
     "cycle": "college",
     "school_id": "SYN-SCH-003",
@@ -325,7 +325,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-013",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -338,7 +338,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-014",
     "cycle": "college",
     "school_id": "SYN-SCH-001",
@@ -351,7 +351,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-014",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -364,7 +364,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-015",
     "cycle": "college",
     "school_id": "SYN-SCH-001",
@@ -377,7 +377,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-015",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -390,7 +390,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-016",
     "cycle": "college",
     "school_id": "SYN-SCH-006",
@@ -403,7 +403,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-016",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -416,7 +416,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-017",
     "cycle": "college",
     "school_id": "SYN-SCH-006",
@@ -429,7 +429,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-017",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -442,7 +442,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-018",
     "cycle": "college",
     "school_id": "SYN-SCH-005",
@@ -455,7 +455,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-018",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -468,7 +468,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-019",
     "cycle": "college",
     "school_id": "SYN-SCH-007",
@@ -481,7 +481,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-019",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -494,7 +494,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-020",
     "cycle": "college",
     "school_id": "SYN-SCH-005",
@@ -507,7 +507,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-020",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -520,7 +520,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-021",
     "cycle": "college",
     "school_id": "SYN-SCH-006",
@@ -533,7 +533,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-021",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -546,7 +546,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-022",
     "cycle": "college",
     "school_id": "SYN-SCH-006",
@@ -559,7 +559,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-022",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -572,7 +572,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-023",
     "cycle": "college",
     "school_id": "SYN-SCH-006",
@@ -585,7 +585,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-023",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -598,7 +598,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-024",
     "cycle": "college",
     "school_id": "SYN-SCH-006",
@@ -611,7 +611,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-024",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -624,7 +624,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-025",
     "cycle": "college",
     "school_id": "SYN-SCH-006",
@@ -637,7 +637,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-025",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -650,7 +650,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-026",
     "cycle": "college",
     "school_id": "SYN-SCH-006",
@@ -663,7 +663,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-026",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -676,7 +676,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-027",
     "cycle": "college",
     "school_id": "SYN-SCH-006",
@@ -689,7 +689,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-027",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -702,7 +702,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-028",
     "cycle": "college",
     "school_id": "SYN-SCH-005",
@@ -715,7 +715,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-028",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -728,7 +728,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-029",
     "cycle": "college",
     "school_id": "SYN-SCH-005",
@@ -741,7 +741,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-029",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -754,7 +754,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-030",
     "cycle": "college",
     "school_id": "SYN-SCH-006",
@@ -767,7 +767,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-030",
     "cycle": "lycee",
     "school_id": "SYN-SCH-008",
@@ -780,7 +780,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-031",
     "cycle": "college",
     "school_id": "SYN-SCH-009",
@@ -793,7 +793,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-031",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -806,7 +806,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-032",
     "cycle": "college",
     "school_id": "SYN-SCH-005",
@@ -819,7 +819,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-032",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -832,7 +832,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-033",
     "cycle": "college",
     "school_id": "SYN-SCH-011",
@@ -845,7 +845,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-033",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -858,7 +858,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-034",
     "cycle": "college",
     "school_id": "SYN-SCH-010",
@@ -871,7 +871,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-034",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -884,7 +884,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-035",
     "cycle": "college",
     "school_id": "SYN-SCH-011",
@@ -897,7 +897,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-035",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -910,7 +910,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-036",
     "cycle": "college",
     "school_id": "SYN-SCH-010",
@@ -923,7 +923,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-036",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -936,7 +936,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-037",
     "cycle": "college",
     "school_id": "SYN-SCH-011",
@@ -949,7 +949,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-037",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -962,7 +962,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-038",
     "cycle": "college",
     "school_id": "SYN-SCH-010",
@@ -975,7 +975,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-038",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -988,7 +988,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-039",
     "cycle": "college",
     "school_id": "SYN-SCH-010",
@@ -1001,7 +1001,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-039",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -1014,7 +1014,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-040",
     "cycle": "college",
     "school_id": "SYN-SCH-010",
@@ -1027,7 +1027,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-040",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -1040,7 +1040,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-041",
     "cycle": "college",
     "school_id": "SYN-SCH-011",
@@ -1053,7 +1053,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-041",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -1066,7 +1066,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-042",
     "cycle": "college",
     "school_id": "SYN-SCH-010",
@@ -1079,7 +1079,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-042",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -1092,7 +1092,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-043",
     "cycle": "college",
     "school_id": "SYN-SCH-010",
@@ -1105,7 +1105,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-043",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -1118,7 +1118,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-044",
     "cycle": "college",
     "school_id": "SYN-SCH-011",
@@ -1131,7 +1131,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-044",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -1144,7 +1144,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-045",
     "cycle": "college",
     "school_id": "SYN-SCH-005",
@@ -1157,7 +1157,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-045",
     "cycle": "lycee",
     "school_id": "SYN-SCH-012",
@@ -1170,7 +1170,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-046",
     "cycle": "college",
     "school_id": "SYN-SCH-014",
@@ -1183,7 +1183,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-046",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1196,7 +1196,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-047",
     "cycle": "college",
     "school_id": "SYN-SCH-015",
@@ -1209,7 +1209,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-047",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1222,7 +1222,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-048",
     "cycle": "college",
     "school_id": "SYN-SCH-016",
@@ -1235,7 +1235,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-048",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1248,7 +1248,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-049",
     "cycle": "college",
     "school_id": "SYN-SCH-015",
@@ -1261,7 +1261,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-049",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1274,7 +1274,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-050",
     "cycle": "college",
     "school_id": "SYN-SCH-014",
@@ -1287,7 +1287,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-050",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1300,7 +1300,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-051",
     "cycle": "college",
     "school_id": "SYN-SCH-015",
@@ -1313,7 +1313,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-051",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1326,7 +1326,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-052",
     "cycle": "college",
     "school_id": "SYN-SCH-014",
@@ -1339,7 +1339,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-052",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1352,7 +1352,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-053",
     "cycle": "college",
     "school_id": "SYN-SCH-016",
@@ -1365,7 +1365,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-053",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1378,7 +1378,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-054",
     "cycle": "college",
     "school_id": "SYN-SCH-015",
@@ -1391,7 +1391,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-054",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1404,7 +1404,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-055",
     "cycle": "college",
     "school_id": "SYN-SCH-013",
@@ -1417,7 +1417,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-055",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1430,7 +1430,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-056",
     "cycle": "college",
     "school_id": "SYN-SCH-016",
@@ -1443,7 +1443,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-056",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1456,7 +1456,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-057",
     "cycle": "college",
     "school_id": "SYN-SCH-014",
@@ -1469,7 +1469,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-057",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1482,7 +1482,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-058",
     "cycle": "college",
     "school_id": "SYN-SCH-014",
@@ -1495,7 +1495,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-058",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1508,7 +1508,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-059",
     "cycle": "college",
     "school_id": "SYN-SCH-013",
@@ -1521,7 +1521,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-059",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
@@ -1534,7 +1534,7 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-060",
     "cycle": "college",
     "school_id": "SYN-SCH-013",
@@ -1547,11 +1547,1181 @@
     "territorial_decision_status": "indeterminate_real_world"
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "origin_id": "SYN-ORI-060",
     "cycle": "lycee",
     "school_id": "SYN-SCH-004",
     "distance_m": 6653.441509945103,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-061",
+    "cycle": "college",
+    "school_id": "SYN-SCH-019",
+    "distance_m": 1151.7262220115806,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-061",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 4344.678709904783,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-062",
+    "cycle": "college",
+    "school_id": "SYN-SCH-019",
+    "distance_m": 1726.8444821350004,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-062",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 5809.683176785777,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-063",
+    "cycle": "college",
+    "school_id": "SYN-SCH-019",
+    "distance_m": 2227.0154194221805,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-063",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 6615.8951626437665,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-064",
+    "cycle": "college",
+    "school_id": "SYN-SCH-021",
+    "distance_m": 3595.3151990540273,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-064",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 6215.653264994289,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-065",
+    "cycle": "college",
+    "school_id": "SYN-SCH-020",
+    "distance_m": 2474.9267194428908,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-065",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 1196.262994217862,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-066",
+    "cycle": "college",
+    "school_id": "SYN-SCH-019",
+    "distance_m": 1037.7187639344606,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-066",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 3375.7514841127436,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-067",
+    "cycle": "college",
+    "school_id": "SYN-SCH-019",
+    "distance_m": 2814.0391672727064,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-067",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 6427.781163490894,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-068",
+    "cycle": "college",
+    "school_id": "SYN-SCH-020",
+    "distance_m": 4685.10493963162,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-068",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 4370.418849957991,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-069",
+    "cycle": "college",
+    "school_id": "SYN-SCH-020",
+    "distance_m": 1260.7807228424642,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-069",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 1505.1520499132678,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-070",
+    "cycle": "college",
+    "school_id": "SYN-SCH-019",
+    "distance_m": 848.0056070938994,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-070",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 4294.617264283033,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-071",
+    "cycle": "college",
+    "school_id": "SYN-SCH-020",
+    "distance_m": 2391.9364174520547,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-071",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 807.212942985853,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-072",
+    "cycle": "college",
+    "school_id": "SYN-SCH-019",
+    "distance_m": 1397.6414802886209,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-072",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 3554.9148282671345,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-073",
+    "cycle": "college",
+    "school_id": "SYN-SCH-020",
+    "distance_m": 609.6449892029078,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-073",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 2110.7305487993654,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-074",
+    "cycle": "college",
+    "school_id": "SYN-SCH-020",
+    "distance_m": 3103.1379108327237,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-074",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 2332.952688378572,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-075",
+    "cycle": "college",
+    "school_id": "SYN-SCH-020",
+    "distance_m": 3286.2906324568735,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-075",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-022",
+    "distance_m": 2724.022762666922,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-076",
+    "cycle": "college",
+    "school_id": "SYN-SCH-024",
+    "distance_m": 4536.829559743502,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-076",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 7247.255363742614,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-077",
+    "cycle": "college",
+    "school_id": "SYN-SCH-024",
+    "distance_m": 2891.9814065420833,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-077",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 5643.4459804189755,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-078",
+    "cycle": "college",
+    "school_id": "SYN-SCH-025",
+    "distance_m": 1405.0524361837554,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-078",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 2880.9691387501853,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-079",
+    "cycle": "college",
+    "school_id": "SYN-SCH-024",
+    "distance_m": 2446.1274063608166,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-079",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 4371.823266906766,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-080",
+    "cycle": "college",
+    "school_id": "SYN-SCH-023",
+    "distance_m": 1626.3796501623583,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-080",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 1260.1033495490863,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-081",
+    "cycle": "college",
+    "school_id": "SYN-SCH-024",
+    "distance_m": 610.2837216828666,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-081",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 3464.1103040797484,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-082",
+    "cycle": "college",
+    "school_id": "SYN-SCH-025",
+    "distance_m": 673.5159230448028,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-082",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 3104.8023581138427,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-083",
+    "cycle": "college",
+    "school_id": "SYN-SCH-024",
+    "distance_m": 2567.7227250062674,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-083",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 3182.139642645752,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-084",
+    "cycle": "college",
+    "school_id": "SYN-SCH-024",
+    "distance_m": 4455.374936731389,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-084",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 7001.346909064183,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-085",
+    "cycle": "college",
+    "school_id": "SYN-SCH-025",
+    "distance_m": 124.96444676726462,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-085",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 3623.563038801994,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-086",
+    "cycle": "college",
+    "school_id": "SYN-SCH-025",
+    "distance_m": 3436.407387012053,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-086",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 1754.5958106970174,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-087",
+    "cycle": "college",
+    "school_id": "SYN-SCH-025",
+    "distance_m": 2891.9508068216064,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-087",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 1563.1031087854526,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-088",
+    "cycle": "college",
+    "school_id": "SYN-SCH-025",
+    "distance_m": 1302.4359109902605,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-088",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 4798.6076332252205,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-089",
+    "cycle": "college",
+    "school_id": "SYN-SCH-023",
+    "distance_m": 2265.5797050573055,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-089",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 4546.2856678457465,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-090",
+    "cycle": "college",
+    "school_id": "SYN-SCH-023",
+    "distance_m": 2773.7176637897296,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-090",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-026",
+    "distance_m": 1152.600585712407,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-091",
+    "cycle": "college",
+    "school_id": "SYN-SCH-027",
+    "distance_m": 5832.950717136519,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-091",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 2184.5957310231533,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-092",
+    "cycle": "college",
+    "school_id": "SYN-SCH-028",
+    "distance_m": 1118.0249395994833,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-092",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 5412.473231673305,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-093",
+    "cycle": "college",
+    "school_id": "SYN-SCH-029",
+    "distance_m": 2025.9921003362294,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-093",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 1869.9430434473531,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-094",
+    "cycle": "college",
+    "school_id": "SYN-SCH-028",
+    "distance_m": 995.2460592731862,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-094",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 5202.066136612274,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-095",
+    "cycle": "college",
+    "school_id": "SYN-SCH-027",
+    "distance_m": 3257.1413685906223,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-095",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 826.1577329969043,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-096",
+    "cycle": "college",
+    "school_id": "SYN-SCH-028",
+    "distance_m": 1262.8394566815973,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-096",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 4305.4280821883285,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-097",
+    "cycle": "college",
+    "school_id": "SYN-SCH-027",
+    "distance_m": 5586.288697767992,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-097",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 2147.3169261605385,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-098",
+    "cycle": "college",
+    "school_id": "SYN-SCH-029",
+    "distance_m": 4538.930478862485,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-098",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 2766.4328394340114,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-099",
+    "cycle": "college",
+    "school_id": "SYN-SCH-028",
+    "distance_m": 1345.8803842632522,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-099",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 5382.378280453319,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-100",
+    "cycle": "college",
+    "school_id": "SYN-SCH-028",
+    "distance_m": 2279.4205395621143,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-100",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-012",
+    "distance_m": 6242.952199289161,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-101",
+    "cycle": "college",
+    "school_id": "SYN-SCH-029",
+    "distance_m": 3264.5379966985683,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-101",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 4098.762103526066,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-102",
+    "cycle": "college",
+    "school_id": "SYN-SCH-027",
+    "distance_m": 3405.033118916622,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-102",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 3320.442389803179,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-103",
+    "cycle": "college",
+    "school_id": "SYN-SCH-027",
+    "distance_m": 1063.7351984209145,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-103",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 2607.4761342138736,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-104",
+    "cycle": "college",
+    "school_id": "SYN-SCH-029",
+    "distance_m": 1577.4529245111096,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-104",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 5206.948330222196,
+    "threshold_m": 5000,
+    "within_threshold_demo": false,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-105",
+    "cycle": "college",
+    "school_id": "SYN-SCH-028",
+    "distance_m": 1628.9108666408335,
+    "threshold_m": 5000,
+    "within_threshold_demo": true,
+    "method": "haversine_sphere_demo",
+    "is_synthetic": true,
+    "coverage_status": "synthetic_scenario_only",
+    "territorial_decision_status": "indeterminate_real_world"
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "origin_id": "SYN-ORI-105",
+    "cycle": "lycee",
+    "school_id": "SYN-SCH-030",
+    "distance_m": 5995.89234084628,
     "threshold_m": 5000,
     "within_threshold_demo": false,
     "method": "haversine_sphere_demo",

@@ -4,3 +4,10 @@ __pycache__/
 node_modules/
 /data/raw/*
 !/data/raw/.gitkeep
+!/data/raw/hcp/
+/data/raw/hcp/*
+!/data/raw/hcp/douars_rgph2024.xlsx
+.pytest_cache/
+web/dist/
+web/test-results/
+web/playwright-report/

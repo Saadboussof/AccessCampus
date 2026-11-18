@@ -1,6 +1,6 @@
 [
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "commune_id": "PILOT-01",
     "cycle": "college",
     "is_synthetic": true,
@@ -17,7 +17,7 @@
     "sites_per_10000_inhabitants": null
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "commune_id": "PILOT-01",
     "cycle": "lycee",
     "is_synthetic": true,
@@ -34,7 +34,7 @@
     "sites_per_10000_inhabitants": null
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "commune_id": "PILOT-02",
     "cycle": "college",
     "is_synthetic": true,
@@ -51,7 +51,7 @@
     "sites_per_10000_inhabitants": null
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "commune_id": "PILOT-02",
     "cycle": "lycee",
     "is_synthetic": true,
@@ -68,7 +68,7 @@
     "sites_per_10000_inhabitants": null
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "commune_id": "PILOT-03",
     "cycle": "college",
     "is_synthetic": true,
@@ -85,7 +85,7 @@
     "sites_per_10000_inhabitants": null
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "commune_id": "PILOT-03",
     "cycle": "lycee",
     "is_synthetic": true,
@@ -102,7 +102,7 @@
     "sites_per_10000_inhabitants": null
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "commune_id": "PILOT-04",
     "cycle": "college",
     "is_synthetic": true,
@@ -119,7 +119,7 @@
     "sites_per_10000_inhabitants": null
   },
   {
-    "lot_id": "demo-taounate-v1",
+    "lot_id": "demo-taounate-v2",
     "commune_id": "PILOT-04",
     "cycle": "lycee",
     "is_synthetic": true,
@@ -132,6 +132,108 @@
     "origin_count": 15,
     "median_distance_m": 9248.82557097994,
     "beyond_threshold_count_demo": 15,
+    "indeterminate_real_world_count": 15,
+    "sites_per_10000_inhabitants": null
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "commune_id": "DEMO-05",
+    "cycle": "college",
+    "is_synthetic": true,
+    "threshold_m": 5000,
+    "coverage_status": "synthetic_scenario_only",
+    "site_count": 3,
+    "located_site_count": 3,
+    "area_km2": 61.8943525023017,
+    "sites_per_100_km2": 4.846968873110737,
+    "origin_count": 15,
+    "median_distance_m": 2227.0154194221805,
+    "beyond_threshold_count_demo": 0,
+    "indeterminate_real_world_count": 15,
+    "sites_per_10000_inhabitants": null
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "commune_id": "DEMO-05",
+    "cycle": "lycee",
+    "is_synthetic": true,
+    "threshold_m": 5000,
+    "coverage_status": "synthetic_scenario_only",
+    "site_count": 1,
+    "located_site_count": 1,
+    "area_km2": 61.8943525023017,
+    "sites_per_100_km2": 1.6156562910369123,
+    "origin_count": 15,
+    "median_distance_m": 3554.9148282671345,
+    "beyond_threshold_count_demo": 4,
+    "indeterminate_real_world_count": 15,
+    "sites_per_10000_inhabitants": null
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "commune_id": "DEMO-06",
+    "cycle": "college",
+    "is_synthetic": true,
+    "threshold_m": 5000,
+    "coverage_status": "synthetic_scenario_only",
+    "site_count": 3,
+    "located_site_count": 3,
+    "area_km2": 61.88690490741931,
+    "sites_per_100_km2": 4.847552167114993,
+    "origin_count": 15,
+    "median_distance_m": 2446.1274063608166,
+    "beyond_threshold_count_demo": 0,
+    "indeterminate_real_world_count": 15,
+    "sites_per_10000_inhabitants": null
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "commune_id": "DEMO-06",
+    "cycle": "lycee",
+    "is_synthetic": true,
+    "threshold_m": 5000,
+    "coverage_status": "synthetic_scenario_only",
+    "site_count": 1,
+    "located_site_count": 1,
+    "area_km2": 61.88690490741931,
+    "sites_per_100_km2": 1.6158507223716645,
+    "origin_count": 15,
+    "median_distance_m": 3464.1103040797484,
+    "beyond_threshold_count_demo": 3,
+    "indeterminate_real_world_count": 15,
+    "sites_per_10000_inhabitants": null
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "commune_id": "DEMO-07",
+    "cycle": "college",
+    "is_synthetic": true,
+    "threshold_m": 5000,
+    "coverage_status": "synthetic_scenario_only",
+    "site_count": 3,
+    "located_site_count": 3,
+    "area_km2": 61.99842075955387,
+    "sites_per_100_km2": 4.838832930333478,
+    "origin_count": 15,
+    "median_distance_m": 2025.9921003362294,
+    "beyond_threshold_count_demo": 2,
+    "indeterminate_real_world_count": 15,
+    "sites_per_10000_inhabitants": null
+  },
+  {
+    "lot_id": "demo-taounate-v2",
+    "commune_id": "DEMO-07",
+    "cycle": "lycee",
+    "is_synthetic": true,
+    "threshold_m": 5000,
+    "coverage_status": "synthetic_scenario_only",
+    "site_count": 1,
+    "located_site_count": 1,
+    "area_km2": 61.99842075955387,
+    "sites_per_100_km2": 1.6129443101111594,
+    "origin_count": 15,
+    "median_distance_m": 4098.762103526066,
+    "beyond_threshold_count_demo": 6,
     "indeterminate_real_world_count": 15,
     "sites_per_10000_inhabitants": null
   }

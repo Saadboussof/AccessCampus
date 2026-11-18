@@ -1,8 +1,12 @@
 """Validate delivered data integrity; this does not validate real-world coverage."""
-import hashlib
 import json
 from collections import Counter
 from pathlib import Path
+
+if __package__:
+    from .integrity import matches_sha256
+else:
+    from integrity import matches_sha256
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -14,7 +18,7 @@ def read(path):
 def main():
     manifest = read('data/synthetic/manifest.json')
     for name, digest in manifest['sha256'].items():
-        assert hashlib.sha256((ROOT/'data/synthetic'/name).read_bytes()).hexdigest() == digest, name
+        assert matches_sha256((ROOT/'data/synthetic'/name).read_bytes(), digest, text=True), name
     origins = read('data/synthetic/origins.geojson')['features']
     schools = read('data/synthetic/schools.geojson')['features']
     communes = {c['id'] for c in read('data/reference/communes_pilot.json')}
@@ -22,7 +26,9 @@ def main():
     assert len(schools) == manifest['school_count']
     assert sum(s['geometry'] is not None for s in schools) == manifest['located_school_count']
     territories = read('data/synthetic/territories.geojson')['features']
-    assert {f['properties']['id'] for f in territories} == communes
+    sector_ids = {f['properties']['id'] for f in territories}
+    assert len(sector_ids) == len(territories) == manifest['territory_count']
+    assert communes <= sector_ids
     bounds = {
         f['properties']['id']: (f['geometry']['coordinates'][0][0], f['geometry']['coordinates'][0][2])
         for f in territories
@@ -32,7 +38,7 @@ def main():
         assert len(ids) == len(set(ids))
         for f in items:
             assert f['properties']['is_synthetic'] is True
-            assert f['properties']['commune_id'] in communes
+            assert f['properties']['commune_id'] in sector_ids
             if f['geometry']:
                 lon, lat = f['geometry']['coordinates']
                 (west, south), (east, north) = bounds[f['properties']['commune_id']]
@@ -51,14 +57,14 @@ def main():
         assert d['commune_id'] in communes
         assert d['geometry'] is None and d['population'] is None
     aggregates = read('data/synthetic/indicators_demo.json')
-    assert len(aggregates) == manifest['indicator_count'] == len(communes)*2
+    assert len(aggregates) == manifest['indicator_count'] == len(sector_ids)*2
     observed_site_counts = Counter((s['properties']['commune_id'], s['properties']['cycle']) for s in schools)
     for row in aggregates:
         assert row['site_count'] == observed_site_counts[row['commune_id'], row['cycle']]
         assert row['sites_per_10000_inhabitants'] is None
     hcp = read('data/reference/hcp_extract_manifest.json')
     extract = ROOT/'data/reference/douars_hcp_2024.json'
-    assert hashlib.sha256(extract.read_bytes()).hexdigest() == hcp['output_sha256']
+    assert matches_sha256(extract.read_bytes(), hcp['output_sha256'], text=True)
     records = read('data/reference/douars_hcp_2024.json')
     assert len({d['hcp_douar_code'] for d in records}) == len(records) == hcp['selected_records']
     assert dict(Counter(d['commune_id'] for d in records)) == hcp['counts_by_commune']
@@ -66,7 +72,7 @@ def main():
         assert record['is_synthetic'] is False and record['geometry'] is None
     raw = ROOT / hcp['source_file']
     if raw.is_file():
-        assert hashlib.sha256(raw.read_bytes()).hexdigest() == hcp['source_sha256']
+        assert matches_sha256(raw.read_bytes(), hcp['source_sha256'])
     print('PASS: demo hashes, unique IDs, spatial fit, cycle links, thresholds, counts, HCP extract.')
     print('Real locations, inventory completeness and administrative boundaries remain unverified.')
 

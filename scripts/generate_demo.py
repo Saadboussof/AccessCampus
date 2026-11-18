@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'data' / 'synthetic'
 SEED = 20261118
-LOT = 'demo-taounate-v1'
+LOT = 'demo-taounate-v2'
 
 
 def save(name, value):
@@ -38,7 +38,10 @@ def main():
     rng = random.Random(SEED)
     # Arbitrary scenario anchors in the Taounate area: no real administrative centroids.
     anchors = [('PILOT-01', [-4.65, 34.49]), ('PILOT-02', [-4.45, 34.59]),
-               ('PILOT-03', [-4.47, 34.51]), ('PILOT-04', [-4.56, 34.43])]
+               ('PILOT-03', [-4.47, 34.51]), ('PILOT-04', [-4.56, 34.43]),
+               ('DEMO-05', [-4.71, 34.58]), ('DEMO-06', [-4.57, 34.59]),
+               ('DEMO-07', [-4.38, 34.44])]
+    sector_labels = ['West', 'Northeast', 'East', 'South', 'Northwest', 'North-central', 'Southeast']
     origins, schools, territories = [], [], []
     for ci, (cid, center) in enumerate(anchors):
         west, east = [round(center[0] + dx, 6) for dx in (-0.040, 0.040)]
@@ -49,7 +52,7 @@ def main():
                 * (math.sin(math.radians(north)) - math.sin(math.radians(south))))
         territories.append({
             'type': 'Feature', 'geometry': {'type': 'Polygon', 'coordinates': [ring]},
-            'properties': {'id': cid, 'name': f'Secteur fictif {ci + 1}',
+            'properties': {'id': cid, 'name': f'Sector {ci + 1} · {sector_labels[ci]}',
                            'lot_id': LOT, 'is_synthetic': True, 'source_id': 'GEN-DEMO',
                            'area_km2': area, 'boundary_status': 'synthetic_rectangle'},
         })
@@ -64,8 +67,10 @@ def main():
             xy = [round(center[0] + rng.uniform(-0.025, 0.025), 6),
                   round(center[1] + rng.uniform(-0.025, 0.025), 6)]
             cycle = 'college' if i < 3 or ci == 3 else 'lycee'
-            schools.append(feature(f'SYN-SCH-{ci*4+i+1:03}', cid,
-                                   f'Etablissement fictif {ci*4+i+1:03}', xy, cycle=cycle,
+            # IDs 017 and 018 belong to the original unlocated records.
+            number = ci * 4 + i + 1 + (2 if ci >= 4 else 0)
+            schools.append(feature(f'SYN-SCH-{number:03}', cid,
+                                   f'Etablissement fictif {number:03}', xy, cycle=cycle,
                                    sector='public_synthetic'))
     # Valid catalog records without usable locations, one per cycle.
     schools.extend([feature('SYN-SCH-017', 'PILOT-01', 'College fictif sans position', None,
@@ -126,7 +131,8 @@ def main():
               if p.suffix in ['.json', '.geojson'] and p.name != 'manifest.json'}
     save('manifest.json', {'lot_id': LOT, 'seed': SEED, 'generated_for': '2026-11-18',
                            'is_synthetic': True, 'origin_count': len(origins),
-                           'school_count': len(schools), 'located_school_count': 16,
+                           'school_count': len(schools), 'territory_count': len(territories),
+                           'located_school_count': sum(s['geometry'] is not None for s in schools),
                            'measure_count': len(measures), 'indicator_count': len(aggregates),
                            'sha256': hashes,
                            'warning': 'Fictional demonstration. No evidence of actual educational coverage.'})

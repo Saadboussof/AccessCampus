@@ -1,0 +1,146 @@
+.atlas-shell { width:min(1512px,calc(100% - 7vw)); margin-inline:auto; }
+.atlas-header { background:#102f37; color:#fff; border-bottom:3px solid #8fbfa3; }
+.atlas-header-inner { min-height:62px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.atlas-brand { display:inline-flex; align-items:center; gap:11px; color:#fff; text-decoration:none; font:750 1.19rem "Inter","Segoe UI",sans-serif; letter-spacing:-.045em; }
+.brand-tile { width:31px; height:31px; border:1px solid #73b3a5; background:#254950; border-radius:9px; display:grid; place-items:center; }
+.brand-tile b { height:15px; width:15px; border:3px solid #c9eee2; border-radius:60% 60% 60% 0; transform:rotate(-45deg); }
+.atlas-header nav { display:flex; gap:6px; align-items:center; }
+.atlas-header nav a { color:#c9d7d7; text-decoration:none; font-size:.88rem; font-weight:600; padding:9px 13px; border-radius:6px; }
+.atlas-header nav a[aria-current] { background:#31525a; color:white; }
+.atlas-header nav a:hover { color:white; background:#27464e; }
+.atlas-header nav .api-link { margin-left:12px; border-left:1px solid #456168; border-radius:0; }
+main.atlas-shell { color:#19363c; font-family:"Inter","Segoe UI",system-ui,sans-serif; padding-bottom:28px; }
+.atlas-heading { padding:25px 0 21px; }
+.atlas-heading p { color:#33635d; font-size:.69rem; font-weight:750; letter-spacing:.145em; }
+.atlas-heading p span { padding:0 4px; color:#85a49a; }
+.atlas-heading h1 { font-family:"Inter","Segoe UI",system-ui,sans-serif; font-size:clamp(2rem,3vw,2.8rem); font-weight:700; line-height:1.12; letter-spacing:-.055em; margin:5px 0; }
+.atlas-heading div { color:#53696c; font-size:.95rem; }
+.atlas-workspace { display:grid; grid-template-columns: minmax(274px, 318px) minmax(0,1fr); border:1px solid #bacac4; border-radius:14px; overflow:hidden; background:#fff; box-shadow:0 8px 28px #263e4310; }
+.route-side { min-width:0; display:flex; flex-direction:column; border-right:1px solid #b9c8bf; background:#fff; }
+.route-title { padding:22px 22px 13px; }
+.route-title h2 { font-size:1.26rem; letter-spacing:-.035em; }
+.route-fields { padding:0 22px 20px; display:grid; gap:6px; }
+.route-fields label { font-size:.79rem; color:#40585e; }
+.route-fields select { background:#fff; border:1px solid #b7c9c3; border-radius:7px; padding:9px 28px 9px 10px; min-height:42px; color:#183339; font-size:.9rem; font-weight:550; }
+.route-fields label:not(:first-child) { margin-top:7px; }
+.journey,.no-walk { padding:17px 22px; border-top:1px solid #dce5e0; }
+.metric-heading { display:flex; gap:7px; align-items:center; color:#405b61; font-weight:600; font-size:.8rem; }
+.walking-glyph { font-size:1.18rem; color:#1954ce; }
+.walk-metric { color:#183d69; font-size:2.6rem; letter-spacing:-.065em; font-weight:700; line-height:1.17; margin:2px 0 15px; font-variant-numeric:tabular-nums; }
+.walk-metric span { font-weight:550; font-size:1.18rem; letter-spacing:-.035em; }
+.journey-stops { margin:0; list-style:none; padding:0; }
+.journey-stops li { position:relative; display:grid; grid-template-columns:22px minmax(0,1fr); gap:10px; }
+.journey-stops li:first-child { padding-bottom:17px; }
+.journey-stops li:first-child::before { content:''; position:absolute; top:22px; bottom:1px; left:10px; border-left:2px dotted #b7c3c9; }
+.journey-stops i { display:grid; place-items:center; height:21px; width:21px; font-style:normal; border-radius:50%; color:white; background:#167464; font-size:.72rem; font-weight:750; }
+.journey-stops li:last-child i { background:#a74b27; }
+.journey-stops small { display:block; color:#566e72; font-size:.75rem; padding-bottom:2px; }
+.journey-stops strong,.journey-stops a { display:inline-block; color:#1f3b40; font-weight:650; font-size:.9rem; overflow-wrap:anywhere; }
+.road-note,.coverage p,.no-walk p { color:#546b70; font-size:.79rem; line-height:1.46; margin-top:14px; }
+.coverage { padding:15px 22px; margin-top:auto; border-top:1px solid #dce5e0; background:#f6f9f6; color:#38565b; font-size:.8rem; }
+.coverage summary { cursor:pointer; font-weight:650; }
+.no-walk h3 { font-size:1rem; }
+.no-walk p { margin-top:5px; }
+.atlas-status { margin:14px 20px; color:#39555e; }
+.cartography { position:relative; display:flex; flex-direction:column; min-width:0; }
+.atlas-map-frame { position:relative; flex:1; min-height:clamp(455px,64vh,720px); isolation:isolate; }
+.atlas-map.leaflet-container { position:absolute; inset:0; width:100%; height:100%; background:#f3efe1; font-family:"Inter","Segoe UI",sans-serif; }
+.atlas-relief { mix-blend-mode:multiply; }
+.atlas-toolbar { position:absolute; z-index:650; top:13px; left:13px; right:13px; display:flex; gap:8px; justify-content:space-between; align-items:flex-start; pointer-events:none; }
+.atlas-toolbar button,.base-modes { pointer-events:auto; }
+.base-modes,.fit-button,.atlas-map .leaflet-control-zoom { background:white; border:1px solid #bcc9be; border-radius:8px; box-shadow:0 2px 9px #23393224; }
+.base-modes { padding:3px; display:inline-flex; }
+.atlas-toolbar button { white-space:nowrap; color:#365155; font:600 .8rem "Inter","Segoe UI",sans-serif; }
+.base-modes button { border:0; border-radius:5px; padding:7px 10px; background:transparent; }
+.base-modes button[aria-pressed=true] { background:#183f45; color:white; }
+.fit-button { padding:8px 10px; }
+.fit-button:hover { background:#f2f7f3; }
+.atlas-map .leaflet-control-zoom { overflow:hidden; margin:0 12px 8px 0; }
+.atlas-map .leaflet-control-zoom a { color:#244248; }
+.atlas-map .leaflet-control-attribution { background:#fffffff0; font-size:10px; }
+.atlas-map .leaflet-control-scale { margin:0 0 8px 12px; }
+.atlas-place { background:none; border:0; text-align:center; color:#394845; font:600 11px/22px "Segoe UI",sans-serif; white-space:nowrap; text-shadow:1px 1px 2px #fff,-1px -1px 2px #fff,0 0 4px white; }
+.atlas-place.town { font-size:15px; font-weight:750; }
+.atlas-place.village { font-size:12px; font-weight:700; }
+.atlas-road-ref { background:transparent; border:0; text-align:center; font:700 9px/15px "Segoe UI",sans-serif; color:#614a29; }
+.atlas-road-ref span { padding:0 4px; border:1px solid #cbae79; border-radius:3px; background:#fff1be; }
+.route-end-name.leaflet-tooltip { color:#183738; background:#fffffff2; font:650 11px/1.25 "Segoe UI",sans-serif; border:1px solid #bdc9c4; border-radius:5px; padding:4px 7px; opacity:1!important; box-shadow:0 1px 4px #36474322; white-space:normal; width:max-content; max-width:140px; }
+.journey-pin { display:grid; place-items:center; border:2px solid white; border-radius:50% 50% 50% 4px; transform-origin:center; background:#167464; color:white; font:750 14px "Segoe UI",sans-serif; box-shadow:0 2px 6px #263c3b66; }
+.journey-pin.pin-B { background:#a74b27; }
+.map-notice { position:absolute; bottom:32px; left:12px; z-index:640; max-width:70%; padding:6px 9px; background:#fffaf0; border-radius:5px; font-size:.74rem; }
+.atlas-legend { display:flex; align-items:center; flex-wrap:wrap; gap:8px 19px; padding:11px 15px; background:#fcfdfb; border-top:1px solid #c8d3c9; color:#486064; font-size:.75rem; }
+.atlas-legend span { display:inline-flex; align-items:center; gap:6px; }
+.route-swatch { width:22px; border-top:4px solid #1954ce; border-radius:3px; }
+.origin-swatch,.school-swatch { display:inline-block; width:9px; height:9px; border-radius:50%; background:#167464; }
+.school-swatch { background:#a74b27; }
+@media(max-width:760px) {
+ .atlas-shell { width:calc(100% - 24px); }
+ .atlas-header-inner { min-height:52px; gap:4px; }
+ .atlas-brand { font-size:1.06rem; gap:7px; }
+ .atlas-header nav { gap:0; }
+ .atlas-header nav a { padding:8px; font-size:.78rem; }
+ .atlas-header nav .api-link { display:none; }
+ .atlas-heading { padding:18px 0 14px; }
+ .atlas-heading div { font-size:.85rem; }
+ .atlas-workspace { display:flex; flex-direction:column; }
+ .route-side { display:contents; }
+ .route-title { padding:13px 14px 8px; order:0; }
+ .route-title h2 { font-size:1.05rem; }
+ .route-fields { order:1; padding:0 14px 13px; grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-rows:auto auto; grid-auto-flow:column; gap:5px 9px; }
+ .route-fields label:not(:first-child) { margin:0; }
+ .route-fields select { font-size:.82rem; padding-left:6px; }
+ .cartography { order:2; }
+ .atlas-map-frame { min-height:clamp(315px,49svh,460px); }
+ .journey,.no-walk { order:3; padding:14px; }
+ .coverage { order:4; padding:13px 14px; }
+ .atlas-legend { gap:7px 12px; font-size:.69rem; }
+}
+
+.school-filters { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px 10px; padding:0 17px 15px; }
+.school-filters .wide { grid-column:1/-1; }
+.school-filters input,.school-filters select { font-size:.84rem; min-height:38px; padding:6px; }
+.ranked-schools { border-top:1px solid #d5e1dc; padding:14px 12px 10px; }
+.ranked-heading { display:flex; align-items:center; gap:8px; margin:0 4px; }
+.ranked-heading h2 { font-size:1rem; letter-spacing:-.02em; }
+.ranked-heading span { background:#e5efeb; border-radius:9px; padding:1px 7px; font-size:.76rem; color:#30544e; font-variant-numeric:tabular-nums; }
+.ranked-caption,.ranked-empty { color:#536a70; font-size:.78rem; margin:4px 4px 10px; }
+.ranked-empty { padding:10px 0; }
+.ranked-list { list-style:none; margin:0; padding:2px; max-height:310px; overflow:auto; }
+.ranked-list li+li { border-top:1px solid #e7edeb; }
+.ranked-list button { display:grid; grid-template-columns:22px 1fr auto; gap:8px; align-items:center; width:100%; text-align:left; border:1px solid transparent; color:#19393e; background:white; border-radius:6px; padding:9px 6px; }
+.ranked-list button[aria-pressed=true] { background:#eaf2f8; border-color:#bacedd; }
+.ranked-list button:hover { background:#f0f6f3; }
+.rank-index { font-size:.74rem; font-weight:650; color:#49646c; text-align:center; }
+.rank-name { min-width:0; }
+.rank-name strong,.rank-name small { display:block; overflow-wrap:anywhere; }
+.rank-name strong { font-size:.82rem; }
+.rank-name small { color:#4c676c; font-size:.73rem; margin-top:3px; }
+.rank-distance { font-variant-numeric:tabular-nums; font-weight:650; font-size:.76rem; color:#254c62; }
+.all-lines { display:flex; align-items:center; gap:6px; margin-left:auto; cursor:pointer; }
+.all-lines input { width:15px; min-height:15px; height:15px; padding:0; accent-color:#175f60; }
+.selected-walk,.selected-demo { display:flex; align-items:center; justify-content:flex-start; gap:clamp(14px,3vw,40px); padding:13px 17px; background:#f7faf9; border-top:1px solid #dce5e0; }
+.selected-walk .walk-metric { font-size:1.65rem; margin-bottom:0; }
+.selected-walk .journey-stops { flex:1; display:flex; flex-wrap:wrap; column-gap:21px; row-gap:8px; }
+.selected-walk .journey-stops li { padding:0; }
+.selected-walk .journey-stops li:before { display:none; }
+.selected-demo small,.selected-demo p { color:#556b70; font-size:.76rem; }
+.selected-demo strong { display:block; font-size:1.45rem; color:#203e70; }
+.selected-demo h3 { font-size:.95rem; }
+.selected-demo button { margin-left:auto; }
+.demo-tabs { display:flex; align-items:center; flex-wrap:wrap; gap:5px; margin:0 0 14px; border-bottom:1px solid #c8d6d2; }
+.demo-tabs a { text-decoration:none; padding:9px 11px; border-bottom:3px solid transparent; color:#51666b; font-size:.9rem; font-weight:650; }
+.demo-tabs a[aria-current=page] { border-color:#237264; color:#174e48; }
+.demo-tabs span { margin-left:auto; font-size:.78rem; color:#4f696b; }
+.demo-line-swatch { width:20px; border-top:3px dashed #385abb; }
+.demo-map .sector-label { background:#ffffffe3; color:#254244; font:650 10px "Segoe UI",sans-serif; border:1px solid #afc0b8; padding:2px 5px; box-shadow:none; pointer-events:none; }
+@media (min-width:761px) { .atlas-workspace { grid-template-columns:minmax(305px,350px) minmax(0,1fr); } }
+@media (max-width:760px) {
+ .school-filters { order:1; padding:0 14px 12px; }
+ .ranked-schools { order:3; }
+ .ranked-list { max-height:260px; }
+ .demo-tabs span { width:100%; margin:3px 10px 8px; }
+ .selected-demo,.selected-walk { align-items:flex-start; flex-wrap:wrap; gap:10px; padding:10px 13px; }
+ .selected-demo button { margin-left:0; }
+ .selected-walk .journey-stops { flex-direction:column; }
+ .all-lines { margin-left:0; }
+}

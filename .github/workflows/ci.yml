@@ -1,0 +1,52 @@
+name: AccessCampus tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgis:
+        image: postgis/postgis:16-3.5
+        env:
+          POSTGRES_DB: accesscampus
+          POSTGRES_USER: accesscampus
+          POSTGRES_PASSWORD: accesscampus_test
+        ports:
+          - 55432:5432
+        options: >-
+          --health-cmd "pg_isready -U accesscampus -d accesscampus"
+          --health-interval 2s --health-timeout 3s --health-retries 30
+    env:
+      DATABASE_URL: postgresql://accesscampus:accesscampus_test@127.0.0.1:55432/accesscampus
+      TEST_DATABASE_URL: postgresql://accesscampus:accesscampus_test@127.0.0.1:55432/accesscampus
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: pip install -r requirements-dev.txt
+      - run: python scripts/validate_data.py
+      - run: python -m pytest
+      - run: npm ci
+        working-directory: web
+      - run: npm run build
+        working-directory: web
+      - run: npx playwright install --with-deps chromium
+        working-directory: web
+      - name: Run browser tests
+        run: |
+          python -m pipeline.load_demo
+          python -m uvicorn api.main:app --port 8000 &
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:8000/healthz >/dev/null; then break; fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:8000/healthz
+          npm --prefix web run test:e2e

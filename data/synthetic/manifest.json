@@ -1,20 +1,21 @@
 {
-  "lot_id": "demo-taounate-v1",
+  "lot_id": "demo-taounate-v2",
   "seed": 20261118,
   "generated_for": "2026-11-18",
   "is_synthetic": true,
-  "origin_count": 60,
-  "school_count": 18,
-  "located_school_count": 16,
-  "measure_count": 120,
-  "indicator_count": 8,
+  "origin_count": 105,
+  "school_count": 30,
+  "territory_count": 7,
+  "located_school_count": 28,
+  "measure_count": 210,
+  "indicator_count": 14,
   "sha256": {
-    "indicators_demo.json": "73413f863c37557c15cb62d245dd3e65571d9ba707aa1602d8c568534f8371cb",
-    "origins.geojson": "9b45ebad558d6952412888950bc77d4fa8ce60190e4d8246842f8d61e7f20fd3",
-    "proximity_demo.json": "f6f6d3c23d31781ac4810ca652dfad577d71d0e177246401933a4211eee07bb4",
+    "indicators_demo.json": "576562d0b830585d24282a1ba012a649e7364c2c45063f2d577fb44ddd7d5509",
+    "origins.geojson": "515c3484ad7587d5c6e79b569ee961eef58f3a25e21cd7ae88fc036893af3e76",
+    "proximity_demo.json": "ff7843231134895d7829418e7b4f79fed9138e41744bb37b6f73ce65d32d60b6",
     "quality_cases.json": "d6add43253818f4447ba03605db9d4110cda8ad9a210d6533ad34808d7839fba",
-    "schools.geojson": "4e18190da8a68a924b353340f4bc1bca3f57e35fe331e5b114679ba18a0390fe",
-    "territories.geojson": "6b55ccedf55c16eb39b8a48608a01cb502ab92d02728ca0af445fdd75fefde0b"
+    "schools.geojson": "2d5e6e9afeeda5c0c5249a6455b3e977646350cd7bbb3fb6cd0dea73b8f0983a",
+    "territories.geojson": "045ef5df8b757113b6ac45a37c213f15f0a880c42042305cf0a6f99427716f22"
   },
   "warning": "Fictional demonstration. No evidence of actual educational coverage."
 }
