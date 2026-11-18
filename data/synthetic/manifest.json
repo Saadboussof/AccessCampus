@@ -1,0 +1,20 @@
+{
+  "lot_id": "demo-taounate-v1",
+  "seed": 20261118,
+  "generated_for": "2026-11-18",
+  "is_synthetic": true,
+  "origin_count": 60,
+  "school_count": 18,
+  "located_school_count": 16,
+  "measure_count": 120,
+  "indicator_count": 8,
+  "sha256": {
+    "indicators_demo.json": "73413f863c37557c15cb62d245dd3e65571d9ba707aa1602d8c568534f8371cb",
+    "origins.geojson": "9b45ebad558d6952412888950bc77d4fa8ce60190e4d8246842f8d61e7f20fd3",
+    "proximity_demo.json": "f6f6d3c23d31781ac4810ca652dfad577d71d0e177246401933a4211eee07bb4",
+    "quality_cases.json": "d6add43253818f4447ba03605db9d4110cda8ad9a210d6533ad34808d7839fba",
+    "schools.geojson": "4e18190da8a68a924b353340f4bc1bca3f57e35fe331e5b114679ba18a0390fe",
+    "territories.geojson": "6b55ccedf55c16eb39b8a48608a01cb502ab92d02728ca0af445fdd75fefde0b"
+  },
+  "warning": "Fictional demonstration. No evidence of actual educational coverage."
+}

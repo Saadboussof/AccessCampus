@@ -1,0 +1,22 @@
+{
+  "source_id": "HCP-DOUAR-2024",
+  "publisher": "Haut-Commissariat au Plan",
+  "source_url": "https://www.hcp.ma/file/245768/",
+  "source_file": "data/raw/hcp/douars_rgph2024.xlsx",
+  "accessed_at": "2026-11-18",
+  "census_reference": "2024-09-01",
+  "source_sha256": "b04fa4f479aa77a4fbd741c50b734fc80e42be3786ea8a94e2adb085fc5ae1b6",
+  "sheet": "خصائص السكان",
+  "columns": "A:J",
+  "region_scope": "rural population excluding nomads",
+  "reuse_status": "Review source terms before public redistribution",
+  "filter_province_ar": "تاونات",
+  "counts_by_commune": {
+    "PILOT-01": 46,
+    "PILOT-02": 21,
+    "PILOT-03": 20,
+    "PILOT-04": 32
+  },
+  "selected_records": 119,
+  "output_sha256": "7769df5e5727e3422096debe7515fe6a13f1b8568194898812ddffdcd9054160"
+}

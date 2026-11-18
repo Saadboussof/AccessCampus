@@ -1,0 +1,122 @@
+[
+  {
+    "id": "REF-DOUAR-01",
+    "name": "Ferricha",
+    "commune_id": "PILOT-01",
+    "kind": "localite",
+    "source_id": "AREP-PROJETS",
+    "source_url": "https://arepfm.ma/p.php?v=Taounate",
+    "geometry": null,
+    "population": null,
+    "coordinate_status": "not_verified",
+    "is_synthetic": false
+  },
+  {
+    "id": "REF-DOUAR-02",
+    "name": "Bin Lswar",
+    "commune_id": "PILOT-02",
+    "kind": "douar",
+    "source_id": "AREP-PROJETS",
+    "source_url": "https://arepfm.ma/p.php?v=Taounate",
+    "geometry": null,
+    "population": null,
+    "coordinate_status": "not_verified",
+    "is_synthetic": false
+  },
+  {
+    "id": "REF-DOUAR-03",
+    "name": "Smamda",
+    "commune_id": "PILOT-02",
+    "kind": "douar",
+    "source_id": "AREP-PROJETS",
+    "source_url": "https://arepfm.ma/p.php?v=Taounate",
+    "geometry": null,
+    "population": null,
+    "coordinate_status": "not_verified",
+    "is_synthetic": false
+  },
+  {
+    "id": "REF-DOUAR-04",
+    "name": "Timdghas Soufla",
+    "commune_id": "PILOT-02",
+    "kind": "douar",
+    "source_id": "AREP-PROJETS",
+    "source_url": "https://arepfm.ma/p.php?v=Taounate",
+    "geometry": null,
+    "population": null,
+    "coordinate_status": "not_verified",
+    "is_synthetic": false
+  },
+  {
+    "id": "REF-DOUAR-05",
+    "name": "Broumyene",
+    "commune_id": "PILOT-03",
+    "kind": "douar",
+    "source_id": "AREP-PROJETS",
+    "source_url": "https://arepfm.ma/p.php?v=Taounate",
+    "geometry": null,
+    "population": null,
+    "coordinate_status": "not_verified",
+    "is_synthetic": false
+  },
+  {
+    "id": "REF-DOUAR-06",
+    "name": "Amlalou",
+    "commune_id": "PILOT-03",
+    "kind": "douar",
+    "source_id": "AREP-PROJETS",
+    "source_url": "https://arepfm.ma/p.php?v=Taounate",
+    "geometry": null,
+    "population": null,
+    "coordinate_status": "not_verified",
+    "is_synthetic": false
+  },
+  {
+    "id": "REF-DOUAR-07",
+    "name": "Karia Haut",
+    "commune_id": "PILOT-04",
+    "kind": "douar_ou_sous_douar",
+    "source_id": "AUTT-AIN-MEDIOUNA",
+    "source_url": "https://www.autt.org.ma/services/DocumentsAUT/DocumentsUrbanisme/AINMEDIOUNA/NOTE_PA_AIN-MEDIOUNA_2025.pdf",
+    "geometry": null,
+    "population": null,
+    "coordinate_status": "not_verified",
+    "is_synthetic": false
+  },
+  {
+    "id": "REF-DOUAR-08",
+    "name": "Ain Ghmari",
+    "commune_id": "PILOT-04",
+    "kind": "douar_ou_sous_douar",
+    "source_id": "AUTT-AIN-MEDIOUNA",
+    "source_url": "https://www.autt.org.ma/services/DocumentsAUT/DocumentsUrbanisme/AINMEDIOUNA/NOTE_PA_AIN-MEDIOUNA_2025.pdf",
+    "geometry": null,
+    "population": null,
+    "coordinate_status": "not_verified",
+    "is_synthetic": false
+  },
+  {
+    "id": "REF-DOUAR-09",
+    "name": "Ain Mediouna El Markaz",
+    "commune_id": "PILOT-04",
+    "kind": "douar_ou_sous_douar",
+    "source_id": "AUTT-AIN-MEDIOUNA",
+    "source_url": "https://www.autt.org.ma/services/DocumentsAUT/DocumentsUrbanisme/AINMEDIOUNA/NOTE_PA_AIN-MEDIOUNA_2025.pdf",
+    "geometry": null,
+    "population": null,
+    "coordinate_status": "not_verified",
+    "is_synthetic": false
+  },
+  {
+    "id": "REF-DOUAR-10",
+    "name": "Sidi Bouknadel",
+    "commune_id": "PILOT-04",
+    "kind": "douar_ou_sous_douar",
+    "source_id": "AUTT-AIN-MEDIOUNA",
+    "source_url": "https://www.autt.org.ma/services/DocumentsAUT/DocumentsUrbanisme/AINMEDIOUNA/NOTE_PA_AIN-MEDIOUNA_2025.pdf",
+    "geometry": null,
+    "population": null,
+    "coordinate_status": "not_verified",
+    "is_synthetic": false
+  }
+]

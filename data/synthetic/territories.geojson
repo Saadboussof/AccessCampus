@@ -1,0 +1,161 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.69,
+              34.452
+            ],
+            [
+              -4.61,
+              34.452
+            ],
+            [
+              -4.61,
+              34.528
+            ],
+            [
+              -4.69,
+              34.528
+            ],
+            [
+              -4.69,
+              34.452
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "PILOT-01",
+        "name": "Secteur fictif 1",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "source_id": "GEN-DEMO",
+        "area_km2": 61.961295985632276,
+        "boundary_status": "synthetic_rectangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.49,
+              34.552
+            ],
+            [
+              -4.41,
+              34.552
+            ],
+            [
+              -4.41,
+              34.628
+            ],
+            [
+              -4.49,
+              34.628
+            ],
+            [
+              -4.49,
+              34.552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "PILOT-02",
+        "name": "Secteur fictif 2",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "source_id": "GEN-DEMO",
+        "area_km2": 61.88690490741931,
+        "boundary_status": "synthetic_rectangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.51,
+              34.472
+            ],
+            [
+              -4.43,
+              34.472
+            ],
+            [
+              -4.43,
+              34.548
+            ],
+            [
+              -4.51,
+              34.548
+            ],
+            [
+              -4.51,
+              34.472
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "PILOT-03",
+        "name": "Secteur fictif 3",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "source_id": "GEN-DEMO",
+        "area_km2": 61.94643286232797,
+        "boundary_status": "synthetic_rectangle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.6,
+              34.392
+            ],
+            [
+              -4.52,
+              34.392
+            ],
+            [
+              -4.52,
+              34.468
+            ],
+            [
+              -4.6,
+              34.468
+            ],
+            [
+              -4.6,
+              34.392
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "PILOT-04",
+        "name": "Secteur fictif 4",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "source_id": "GEN-DEMO",
+        "area_km2": 62.005840049498666,
+        "boundary_status": "synthetic_rectangle"
+      }
+    }
+  ]
+}

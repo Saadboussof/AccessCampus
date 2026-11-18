@@ -1,0 +1,63 @@
+[
+  {
+    "case": "duplicate_source_id",
+    "input_ids": [
+      "X1",
+      "X1"
+    ],
+    "expected": "quarantine_or_review"
+  },
+  {
+    "case": "invalid_latitude",
+    "coordinates": [
+      -4.5,
+      134.5
+    ],
+    "expected": "quarantine_point"
+  },
+  {
+    "case": "swapped_axes",
+    "coordinates": [
+      34.5,
+      -4.5
+    ],
+    "expected": "outside_pilot_review"
+  },
+  {
+    "case": "unknown_commune",
+    "commune_id": "UNKNOWN",
+    "expected": "quarantine_relation"
+  },
+  {
+    "case": "threshold",
+    "distance_m": 4999,
+    "expected_within": true
+  },
+  {
+    "case": "threshold",
+    "distance_m": 5000,
+    "expected_within": true
+  },
+  {
+    "case": "threshold",
+    "distance_m": 5001,
+    "expected_within": false
+  },
+  {
+    "case": "no_destination",
+    "cycle": "university",
+    "expected": "no_observed_destination"
+  },
+  {
+    "case": "incomplete_inventory",
+    "expected": "indeterminate"
+  },
+  {
+    "case": "zero_population",
+    "expected_ratio": null
+  },
+  {
+    "case": "outside_province_destination",
+    "expected": "include_if_eligible_in_search_extent"
+  }
+]

@@ -1,0 +1,371 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.656162,
+          34.498206
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-001",
+        "commune_id": "PILOT-01",
+        "name": "Etablissement fictif 001",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.655082,
+          34.478482
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-002",
+        "commune_id": "PILOT-01",
+        "name": "Etablissement fictif 002",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.639944,
+          34.504899
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-003",
+        "commune_id": "PILOT-01",
+        "name": "Etablissement fictif 003",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.636524,
+          34.47054
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-004",
+        "commune_id": "PILOT-01",
+        "name": "Etablissement fictif 004",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "lycee",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.438682,
+          34.566285
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-005",
+        "commune_id": "PILOT-02",
+        "name": "Etablissement fictif 005",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.458115,
+          34.594
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-006",
+        "commune_id": "PILOT-02",
+        "name": "Etablissement fictif 006",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.446698,
+          34.58828
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-007",
+        "commune_id": "PILOT-02",
+        "name": "Etablissement fictif 007",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.465611,
+          34.582459
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-008",
+        "commune_id": "PILOT-02",
+        "name": "Etablissement fictif 008",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "lycee",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.480714,
+          34.49606
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-009",
+        "commune_id": "PILOT-03",
+        "name": "Etablissement fictif 009",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.480317,
+          34.50427
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-010",
+        "commune_id": "PILOT-03",
+        "name": "Etablissement fictif 010",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.467071,
+          34.500638
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-011",
+        "commune_id": "PILOT-03",
+        "name": "Etablissement fictif 011",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.445135,
+          34.523666
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-012",
+        "commune_id": "PILOT-03",
+        "name": "Etablissement fictif 012",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "lycee",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.567734,
+          34.438656
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-013",
+        "commune_id": "PILOT-04",
+        "name": "Etablissement fictif 013",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.553131,
+          34.413898
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-014",
+        "commune_id": "PILOT-04",
+        "name": "Etablissement fictif 014",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.556194,
+          34.442898
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-015",
+        "commune_id": "PILOT-04",
+        "name": "Etablissement fictif 015",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.549784,
+          34.411505
+        ]
+      },
+      "properties": {
+        "id": "SYN-SCH-016",
+        "commune_id": "PILOT-04",
+        "name": "Etablissement fictif 016",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "synthetic",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "SYN-SCH-017",
+        "commune_id": "PILOT-01",
+        "name": "College fictif sans position",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "missing",
+        "source_id": "GEN-DEMO",
+        "cycle": "college",
+        "sector": "public_synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "SYN-SCH-018",
+        "commune_id": "PILOT-02",
+        "name": "Lycee fictif sans position",
+        "lot_id": "demo-taounate-v1",
+        "is_synthetic": true,
+        "coordinate_status": "missing",
+        "source_id": "GEN-DEMO",
+        "cycle": "lycee",
+        "sector": "public_synthetic"
+      }
+    }
+  ]
+}
