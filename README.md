@@ -1,8 +1,8 @@
 # AccessCampus | Taounate pilot
 
-**Local prototype · 18 November 2026 · ENSA Al Hoceïma**
+**Local prototype · 1 December 2026 · ENSA Al Hoceïma**
 
-AccessCampus helps guidance counselors and territorial planners answer two questions. Which public lower or upper secondary school is the closest observed option for a settlement? Where do differences in proximity warrant a closer look?
+AccessCampus helps guidance counselors and territorial planners answer two questions. Which mapped primary or secondary school is the closest observed option for a settlement? Where do differences in proximity warrant a closer look?
 
 A **douar** is a rural settlement and serves as a potential starting point for a distance calculation. A **commune** is the administrative unit used to group and compare results. For example, an origin in Bni Oulid may be closer to an eligible school across the commune boundary. The search area therefore includes neighboring schools when relevant.
 
@@ -16,19 +16,19 @@ With Docker Desktop running, open PowerShell in this folder and run:
 docker compose up --build -d --wait
 ```
 
-Open the [school route planner](http://127.0.0.1:8000/). Choose a starting place, then set **School sector** to **My sector**, **All sectors**, or one of the seven named sectors. The planner ranks matching schools by walking distance. Select a row or school marker to draw its route. Filter further by school level, name, or maximum distance. **Show all routes** overlays matching alternatives. **Terrain** uses a bundled geographic basemap and elevation relief. **Street map** loads standard OpenStreetMap tiles online. **Fit route** brings the endpoints back into view. The [demo analysis](http://127.0.0.1:8000/?view=demo) opens the seven-sector PostGIS workspace. Choose a demo origin to rank schools by straight-line distance, or open **Sector comparison** for side-by-side indicators. [Interactive API docs](http://127.0.0.1:8000/docs).
+Open the [school route planner](http://127.0.0.1:8000/). Choose a starting place, then set **School sector** to **My sector**, **All sectors**, or a named commune. The planner ranks matching schools by walking distance. Select a row or school marker to draw its route. Filter further by school level, name, or maximum distance. **Show all routes** overlays matching alternatives. **Terrain** uses a bundled geographic basemap and elevation relief. **Street map** loads standard OpenStreetMap tiles online. **Fit route** brings the endpoints back into view. The [demo analysis](http://127.0.0.1:8000/?view=simulation) opens the seven-sector PostGIS workspace. Choose a demo origin to rank schools by straight-line distance, or open **Sector comparison** for side-by-side indicators. [Interactive API docs](http://127.0.0.1:8000/docs).
 
-The named sectors are Aïn Aïcha, Aïn Maatouf, Aïn Mediouna, Bni Oulid, Bouadel, Bouhouda, and Taounate. The atlas assigns each school and starting place to its nearest sector center. Official school catchments require separate data. The filter applies to school locations, and routes may cross sectors along the walking network.
+Open the [commune map and school directory](http://127.0.0.1:8000/?view=sectors) to explore 49 contiguous administrative areas. Click a polygon to filter the schools in that commune. The school register includes 176 primary schools, 50 lower secondary schools and 28 upper secondary schools. Additional OpenStreetMap sites are shown separately when their identity cannot be linked to a register entry. The directory shows which records have campus coordinates. The walking catalog contains 33 geolocated sites, including nine primary, eleven lower secondary, five upper secondary and eight with an unclassified level. Twenty-four sites link to ministry records.
 
 The first build downloads dependencies. The default terrain map and walking routes then run offline. Use `docker compose logs app db` to diagnose startup and `docker compose down` to stop the services while retaining the local database.
 
 ## Walking routes in Taounate
 
-The 18 November 2026 extract covers 33 settlements and neighborhoods, including Aïn Aïcha, Bni Oulid, Bouadel, and Aïn Mediouna. It contains six mapped school sites after deduplication. Two are classified as lower secondary, one as upper secondary, and three have an unknown level. The primary-school filter has no classified candidates in this extract. This is community map coverage. Official enrollment, school operation, public status, and entrances need verification. The catalog includes the original OSM IDs and five source URLs. [Atlas catalog and source fingerprints](data/atlas/catalog.json).
+Starting places and mapped schools are assigned to the commune polygon containing their coordinates. Choose **My sector** to limit destinations to the starting commune. A walking path can cross other communes. Municipal boundaries describe the administrative geography. Official school admission zones would require a separate source.
 
-For example, select **Zrizer** and **Lower secondary**. The shortest mapped walk ends near **Lycée Collégial Al Wahda** after approximately **6.84 km**. Distances cover the road portion. Small offsets from place and school markers to their projected road points appear alongside the result. A distance above 200 m to the graph or a disconnected destination produces an unavailable result. The graph considers eligible sites within the study window and can miss a nearer school or path outside its coverage.
+For example, choose **Taounate**, **My sector** and **Upper secondary**, then select **Ibn Sina**. The distance measures the foot-accessible road portion between the two matched points. The maximum matching offset is 200 metres. A missing connection produces an unavailable result. Detailed terrain is bundled around Taounate town. Provincial roads and commune boundaries are available offline throughout the province.
 
-The terrain view draws real roads, buildings, water features and land cover from OpenStreetMap. Shaded relief and 100 m contour shading come from elevation data. The map uses these sources for display and walking-network length for route ranking. Atlas geography and derived routing data are available under ODbL 1.0. Terrain Tiles was accessed on 18 November 2026. [OpenStreetMap contributors and ODbL](https://www.openstreetmap.org/copyright) · [Mapzen Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) · [USGS and terrain provider credits](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+Directory records retain the ministry spelling, address and workbook row. Reviewed links connect matching names and communes to campus points from OpenStreetMap, the 2022 MTNRA geoportal and the November 2026 Overture Places release. Overture points come from Meta. Source IDs, licenses, names and coordinates are preserved in [the reviewed point extract](data/reference/overture_school_points.json). School entrances and current pedestrian access still require field verification. [Ministry registers](data/atlas/directory.json) · [Boundary publisher](https://communes.pages.dev/fr/provinces/taounate/) · [OpenStreetMap and ODbL](https://www.openstreetmap.org/copyright) · [Terrain attribution](https://registry.opendata.aws/terrain-tiles/).
 
 PostGIS and the dashboard bind to localhost. To override an occupied port, set `$env:ACCESSCAMPUS_PORT = '8001'` for the dashboard or `$env:ACCESSCAMPUS_DB_PORT = '55433'` for host access to PostGIS before starting. The Compose database credentials are for local development.
 
@@ -61,8 +61,8 @@ The HCP workbook extract contains **119 rural records**, with the original geogr
 
 | Input | Source and current status | Work needed for the real batch |
 | --- | --- | --- |
-| Public school inventory | Resources identified on Morocco's Open Data portal. [Lower secondary schools](https://data.gov.ma/data/fr/dataset/liste-de-etablissements-publics-collegial), [July 2026 lower secondary resource](https://www.data.gov.ma/data/fr/dataset/liste-de-etablissements-publics-collegial/resource/e13f4f7f-054e-4186-8197-bccf1bb251d2), and [public school lists including upper secondary](https://data.gov.ma/data/fr/dataset/listes-des-etablissements-scolaires-publics). | Obtain both cycles and check school year, public status, stable site codes, location precision, and coverage. Cross-check with the regional academy or provincial education authority. |
-| Administrative boundaries | Official commune polygons still needed. The demo provides seven fictional rectangles. | Obtain a dated layer and check geometry, codes, reuse rights, and agreement with the census geography. |
+| Public school inventory | Three MENPS July 2026 registers, filtered to Taounate and linked by commune. | Verify campus coordinates and reconcile unmatched sites. |
+| Administrative boundaries | The atlas bundles the 49 municipal polygons distributed by Communes du Maroc, with HCP names and OSM geometry. | Verify against local authority boundaries for decisions about school admission. |
 | Population | Commune totals verified. The [HCP census workbook](https://www.hcp.ma/file/245768/) was downloaded and filtered to the four communes. | Confirm public reuse terms and validate links between settlement names and census units. |
 | Origins for distance calculations | Place names and census records are available. Verified origin coordinates are still needed. | Use a reliable GIS reference, cross-checked OpenStreetMap point, or field check. Adopt a consistent rule such as the center of the inhabited area. Record coordinate precision, method, and evidence. |
 | Roads | The planner uses a dated local OSM extract with source fingerprints. | Check paths, barriers, and school entrances in the field. [OpenStreetMap attribution and ODbL terms](https://www.openstreetmap.org/copyright). |
@@ -170,7 +170,7 @@ The planner measures approximate horizontal walking-network length using a local
 
 ## 7. Implemented API and website
 
-The geographic planner uses `GET /api/v1/atlas` for the catalog, `/api/v1/atlas/basemap` and `/api/v1/atlas/relief` for cartography, and `/api/v1/atlas/nearby/node/{osm_id}?level=all` for the ranked school and geometry pairs. The singular `/route/` endpoint serves the closest match. Both endpoints accept `sector=same` for the origin's sector or a named sector's OSM ID such as `sector=node%2F843853080` for Taounate. The demo analysis uses the following batch-scoped endpoints. GeoJSON uses longitude followed by latitude.
+The geographic planner uses `GET /api/v1/atlas` for the catalog, `/api/v1/atlas/basemap` and `/api/v1/atlas/relief` for cartography, and `/api/v1/atlas/nearby/node/{osm_id}?level=all` for the ranked school and geometry pairs. The singular `/route/` endpoint serves the closest match. Both endpoints accept `sector=same` for the origin's sector or a commune code, or a historical sector alias such as `sector=node%2F843853080` for Taounate. The demo analysis uses the following batch-scoped endpoints. GeoJSON uses longitude followed by latitude.
 
 | Route | Expected response |
 | --- | --- |

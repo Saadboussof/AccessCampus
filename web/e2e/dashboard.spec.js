@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test('ranks demo schools from the chosen spot and draws the selected links', async ({page}) => {
-  await page.goto('/?view=demo');
+  await page.goto('/?view=simulation');
   await expect(page.getByRole('heading',{name:'Sector analysis'})).toBeVisible();
   await expect(page.getByText('7 sectors · 105 origins · 30 schools')).toBeVisible();
   const rows = page.getByRole('region',{name:'Nearby schools'}).getByRole('button');
@@ -29,7 +29,7 @@ test('ranks demo schools from the chosen spot and draws the selected links', asy
 
 test('explores all three new sectors and compares two on mobile', async ({page}) => {
   await page.setViewportSize({width:390,height:844});
-  await page.goto('/?view=demo');
+  await page.goto('/?view=simulation');
   for (const id of ['DEMO-05','DEMO-06','DEMO-07']) {
     await page.getByLabel('Starting sector').selectOption(id);
     await page.getByLabel('School sector').selectOption(id);

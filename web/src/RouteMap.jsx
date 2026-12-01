@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
+import { communeLayer, schoolColors } from './communeLayer.js';
+import { endpoint, useResource } from './data.js';
 import { addPlaceLabels, createStreetAtlas, latLng, safeText } from './streetAtlas.js';
 
 function pin(position, letter, name, group) {
@@ -14,13 +16,18 @@ export function RouteMap({ catalog, base, origin, school, route, rows, showAll, 
   const [mode, setMode] = useState('terrain');
   const [tileError, setTileError] = useState(false);
   const [w, s, e, n] = catalog.bounds;
+  const [rw, rs, re, rn] = catalog.relief_bounds;
+  const boundaries = useResource(endpoint('atlas/communes'));
+  useEffect(() => {
+    if (boundaries.data && mapRef.current) return communeLayer(mapRef.current,boundaries.data,{selected:origin?.area_id});
+  },[boundaries.data, origin?.area_id]);
 
   function frame(map, bounds) {
     if (bounds?.isValid()) map.fitBounds(bounds, { padding: [48, 48], maxZoom: 16, animate: false });
   }
 
   useEffect(() => {
-    const map = L.map(element.current, { zoomControl: false, minZoom: 10, maxZoom: 18,
+    const map = L.map(element.current, { zoomControl: false, minZoom: 8, maxZoom: 18,
       maxBounds: [[s-0.07, w-0.1], [n+0.07, e+0.1]], maxBoundsViscosity: 0.95,
       scrollWheelZoom: false }).setView([34.53, -4.62], 13);
     mapRef.current = map;
@@ -44,7 +51,7 @@ export function RouteMap({ catalog, base, origin, school, route, rows, showAll, 
     const map = mapRef.current;
     if (mode === 'terrain') {
       // The image is georeferenced to the exact Web Mercator study bounds.
-      const shade = L.imageOverlay('/api/v1/atlas/relief', [[s,w],[n,e]], {
+      const shade = L.imageOverlay('/api/v1/atlas/relief', [[rs,rw],[rn,re]], {
         pane: 'tilePane', zIndex: 2, opacity: 0.48, className: 'atlas-relief', interactive: false,
       }).addTo(map);
       const attribution = '<a href="https://registry.opendata.aws/terrain-tiles/">Relief · Mapzen / USGS</a>';
@@ -56,7 +63,7 @@ export function RouteMap({ catalog, base, origin, school, route, rows, showAll, 
     tiles.on('tileerror', () => { if (alive) { setTileError(true); setMode('terrain'); } });
     tiles.addTo(map);
     return () => { alive = false; tiles.remove(); };
-  }, [mode, w, s, e, n]);
+  }, [mode, rw, rs, re, rn]);
 
   useEffect(() => {
     if (mode === 'terrain') return addPlaceLabels(mapRef.current, catalog.origins, base, origin, onSelect);
@@ -68,7 +75,7 @@ export function RouteMap({ catalog, base, origin, school, route, rows, showAll, 
     for (const item of rows) {
       if (showAll && item.status === 'ok') {
         const coords = item.geometry.coordinates.map(latLng);
-        allPoints.push(...coords);
+        for (const coordinate of coords) allPoints.push(coordinate);
         if (item.id !== school?.id) {
           L.polyline(coords, {className:'alternate-walk', color:'#637ba2', weight:3.3, opacity:0.8, dashArray:'7 5'})
             .bindTooltip(safeText(item.name)).on('click', () => onSelectSchool(item.id)).addTo(layer);
@@ -76,7 +83,7 @@ export function RouteMap({ catalog, base, origin, school, route, rows, showAll, 
       }
       if (item.id === school?.id) continue;
       L.circleMarker(latLng(item.point), { radius: 4, color: '#fff', weight: 1.5,
-        fillColor: '#a45128', fillOpacity: 1 }).bindTooltip(safeText(item.name)).on('click', () => onSelectSchool(item.id)).addTo(layer);
+        fillColor: schoolColors[item.level], fillOpacity: 1 }).bindTooltip(safeText(item.name)).on('click', () => onSelectSchool(item.id)).addTo(layer);
     }
     if (origin) pin(latLng(origin.point), 'A', origin.name, layer);
     if (school) pin(latLng(school.point), 'B', school.name, layer);
@@ -90,7 +97,7 @@ export function RouteMap({ catalog, base, origin, school, route, rows, showAll, 
       }
       extent.current = L.latLngBounds([...points, ...allPoints, latLng(origin.point), latLng(school.point)]);
       frame(mapRef.current, extent.current);
-    } else if (origin) {
+    } else if (origin && (!school || school.status !== 'ok')) {
       extent.current = L.latLngBounds([latLng(origin.point)]);
       if (school) extent.current.extend(latLng(school.point));
       if (showAll) for (const pos of allPoints) extent.current.extend(pos);

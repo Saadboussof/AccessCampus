@@ -74,7 +74,7 @@ def main():
     if raw.is_file():
         assert matches_sha256(raw.read_bytes(), hcp['source_sha256'])
     print('PASS: demo hashes, unique IDs, spatial fit, cycle links, thresholds, counts, HCP extract.')
-    print('Real locations, inventory completeness and administrative boundaries remain unverified.')
+    print('Synthetic checks complete. Province geometry, directory and routing are tested in tests/test_province.py.')
 
 
 if __name__ == '__main__':

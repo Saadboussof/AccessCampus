@@ -89,7 +89,7 @@ export function DemoContent() {
   const batch = useResource(endpoint('batches/active'));
   return <main className="atlas-shell" id="main">
     <div className="atlas-heading"><p>TAOUNATE PROVINCE <span>/</span> SIMULATED DATA</p><h1>Sector analysis</h1>
-      <div>Explore fictional school locations and compare access across sectors.</div></div>
+      <div>Compare simulated school distances across seven scenario groups. The map shows the actual commune boundaries.</div></div>
     {batch.error ? <Status error={batch.error}/> : batch.data ? <Explorer batch={batch.data}/> : <Status>Loading the published demo…</Status>}
   </main>;
 }

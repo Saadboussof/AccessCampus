@@ -38,21 +38,18 @@ AccessCampus/
 
 ## Geographic data and routes
 
-| Producer | Stored output or input | Consumer |
+| Producer | Stored output | Consumer |
 | --- | --- | --- |
-| [osm_extract.py](pipeline/osm_extract.py) | Five OSM XML map windows in a local cache. Checks coverage, records source URLs and hashes, and merges duplicate OSM IDs across windows. | [build_atlas.py](pipeline/build_atlas.py) reads coordinates, ways, tags, named places and school footprints. |
-| [build_atlas.py](pipeline/build_atlas.py) | [catalog.json](data/atlas/catalog.json) contains original OSM IDs, points, school levels, seven named sector centers, source metadata and snapshot date. Each origin and school carries its closest center's `area_id`. [basemap.json.gz](data/atlas/basemap.json.gz) contains roads, water, buildings and land cover. | [atlas.py](api/atlas.py) serves both files. [streetAtlas.js](web/src/streetAtlas.js) renders vector features and place labels into Leaflet tiles. |
-| [walking.py](pipeline/walking.py) | Places and schools attach to eligible road segments within 200 m. Dijkstra's algorithm finds paths over shared road nodes. [routes.json.gz](data/atlas/routes.json.gz) records an ordered result per school for every origin, including an explicit status when disconnected. | [atlas.py](api/atlas.py) returns all eligible results at `/api/v1/atlas/nearby/node/{id}`. The existing `/api/v1/atlas/route/node/{id}` returns the nearest result for a level. |
-| [build_relief.py](pipeline/build_relief.py) | [relief.png](data/atlas/relief.png) contains the hillshade generated from 12 public Mapzen elevation tiles. NumPy and Pillow are required only for terrain regeneration. | [RouteMap.jsx](web/src/RouteMap.jsx) places it over the georeferenced basemap. Street map mode loads online OSM tiles; if they fail the map returns to local terrain. |
+| [province_sources.py](pipeline/province_sources.py) selects Taounate from the three MENPS workbooks, the regional boundary layer and the Geofabrik Morocco extract. | The local preparation cache holds school and place records, barriers and pedestrian ways. | [build_province.py](pipeline/build_province.py) joins the source records using HCP commune codes and the [reviewed school matches](data/reference/school_matches.json). It also validates [Overture campus points](data/reference/overture_school_points.json) against the register and each municipal polygon. |
+| The provincial builder assigns each mapped point to its containing commune and preserves each ministry record with its source row. | [Commune shapes](data/atlas/communes.geojson), [public school directory](data/atlas/directory.json), [mapped catalog](data/atlas/catalog.json). | [Province.jsx](web/src/Province.jsx) displays the directory and calls [communeLayer.js](web/src/communeLayer.js) to draw, label and select polygons. |
+| [province_network.py](pipeline/province_network.py) splits accessible ways at intersections and pedestrian access points. | [Routing graph](data/atlas/routes.json.gz) stores directional arcs, distances, shapes and matched locations. | [atlas_network.py](api/atlas_network.py) finds shortest walking paths. [atlas.py](api/atlas.py) serves rankings and optional geometry to [RoutePlanner.jsx](web/src/RoutePlanner.jsx). |
+| The original pilot terrain and new provincial road lines share one offline basemap. | [Vector map](data/atlas/basemap.json.gz) and [local hillshade](data/atlas/relief.png). | [RouteMap.jsx](web/src/RouteMap.jsx) renders the selected walk, alternate routes, boundaries and terrain. |
 
-For example, Zrizer has OSM ID `node/1811027592`. Selecting **Lower secondary** requests `/api/v1/atlas/nearby/node/1811027592?level=college`. The results include Lycée Collégial Al Wahda at 6.84 km and Collége Ennahda at 7.57 km. The UI joins each result's `school_id` to the catalog and draws the geometry belonging to the selected row.
-
-To rebuild the atlas, run the following commands from the project root. Empty cache directories cause fresh downloads. For exact historical reproduction use the XML files matching the hashes in the catalog.
+To reproduce the provincial build, use Python 3.12+ with `osmium`, `shapely` and `openpyxl`. In a cache directory, save the three workbooks under their published filenames, the regional layer as `03.geojson`, the MTNRA public-services point workbook as `geoportail.xlsx`, and the dated Morocco extract as `morocco.osm.pbf`. URLs and SHA-256 digests are recorded in the bundled catalog and directory. The supplied basemap contains the original town-scale background.
 
 ~~~powershell
-python -m pipeline.build_atlas data/raw/osm
-python -m pip install numpy Pillow
-python -m pipeline.build_relief data/raw/elevation
+python -m pipeline.province_sources data/raw/province
+python -m pipeline.build_province data/raw/province
 docker compose up --build -d --wait
 ~~~
 

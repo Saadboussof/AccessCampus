@@ -81,3 +81,9 @@ The geographic planner, seven-sector demo, reference extracts, and original HCP 
 ## 9. Interpret the results
 
 The map measures access within the study snapshot. The results depend on coverage of settlements, schools, paths, and entrances. Three of the six school sites still have an unknown level, and public status and school entrances require verification. Province-wide planning and official school assignment would require a verified school register, official catchment boundaries, and field-checked access points. The PostGIS demo illustrates the analytical workflow with synthetic data. [Data coverage and sources](README.md#2-pilot-locations-and-evidence).
+
+## 10. Provincial commune map and public school registers · 1 December 2026
+
+The atlas now uses the 49 named commune polygons for Taounate. Each geographic origin and mapped school gets its sector from the polygon containing its coordinates. Clicking a commune in the **Commune map** filters the school directory. The July 2026 ministry workbooks contribute 176 primary, 50 lower secondary and 28 upper secondary school records. Workbook rows without a matched campus point remain available by name, address and commune.
+
+The walking planner uses the November 2026 Geofabrik road network with a buffer outside the provincial boundary. It ranks destinations by pedestrian network distance on demand. The sources of campus points are OpenStreetMap, the 2022 public-services geoportal and Overture Places. Reviewed matches and source identifiers are kept under `data/reference/`. The historical synthetic exercise is available under **Demo analysis**. The [structure guide](PROJECT_STRUCTURE.md) documents the build and file relationships.

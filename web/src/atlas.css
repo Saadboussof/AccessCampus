@@ -144,3 +144,16 @@ main.atlas-shell { color:#19363c; font-family:"Inter","Segoe UI",system-ui,sans-
  .selected-walk .journey-stops { flex-direction:column; }
  .all-lines { margin-left:0; }
 }
+
+.commune-name { color:#183745; text-align:center; font:650 10px/18px "Segoe UI",sans-serif; white-space:nowrap; text-shadow:0 1px 3px white,0 -1px 2px white; pointer-events:none; }
+.province-map .leaflet-container { background:#f1f4f0; }
+.province-map { min-height:clamp(440px,63vh,740px); }
+.province-detail { padding:14px 20px; border-top:1px solid #d6e0db; color:#28454b; font-size:.88rem; }
+.province-detail p { margin:4px 0; }
+.directory-list { list-style:none; padding:0; margin:0; max-height:300px; overflow:auto; }
+.directory-list button { width:100%; padding:9px 10px; border:0; border-bottom:1px solid #dce4df; background:white; color:#234449; text-align:left; }
+.directory-list button:hover,.directory-list button[aria-pressed=true] { background:#deedf1; }
+.directory-list small,.directory-list strong { display:block; }
+.directory-list small { color:#49646a; }
+.mapped-control { grid-column:1/-1; font-size:.83rem; }
+@media(max-width:760px){.province-map { min-height:400px; }.directory-list { max-height:190px; }.atlas-header-inner {flex-wrap:wrap;}}

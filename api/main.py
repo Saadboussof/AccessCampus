@@ -1,15 +1,17 @@
 """Read-only API for the active AccessCampus demo and its versioned results."""
 from collections.abc import Iterator
+from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Annotated, Literal
 
 import psycopg
 from fastapi import Depends, FastAPI, HTTPException, Query
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
 from api.db import connect
-from api.atlas import router as atlas_router
+from api.atlas import read_catalog, router as atlas_router
+from api.atlas_network import shortest_tree
 
 Cycle = Literal["college", "lycee"]
 LotId = Annotated[str | None, Query(max_length=100)]
@@ -45,7 +47,14 @@ def _feature_collection(rows: list[dict]) -> dict:
 
 
 def create_app(database: str | None = None, web_dir: Path = WEB_DIST) -> FastAPI:
+    @asynccontextmanager
+    async def lifespan(_app):
+        # Load the provincial graph once before the server accepts concurrent searches.
+        shortest_tree(read_catalog()["default_origin"])
+        yield
+
     app = FastAPI(
+        lifespan=lifespan,
         title="AccessCampus",
         version="0.1.0",
         description="Taounate walking routes from OpenStreetMap and a separate synthetic PostGIS analysis.",
@@ -197,6 +206,10 @@ def create_app(database: str | None = None, web_dir: Path = WEB_DIST) -> FastAPI
         }
 
     if web_dir.is_dir():
+        @app.get("/", include_in_schema=False)
+        def dashboard():
+            return FileResponse(web_dir / "index.html", headers={"Cache-Control": "no-store"})
+
         app.mount("/", StaticFiles(directory=web_dir, html=True), name="dashboard")
     else:
         @app.get("/", include_in_schema=False)

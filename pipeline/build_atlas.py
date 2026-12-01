@@ -26,6 +26,9 @@ def name(tags):
 
 
 def classify(tags):
+    isced = tags.get("isced:level", "").strip()
+    if isced in {"1","2","3"}:
+        return {"1":"primary","2":"college","3":"lycee"}[isced]
     values = " ".join(tags.get(k, "") for k in ("name", "name:fr", "name:en", "name:ar", "school", "school:level"))
     words = "".join(c for c in unicodedata.normalize("NFKD", values.lower()) if not unicodedata.combining(c))
     if any(w in words for w in ("college", "collegial", "إعداد", "اعداد", "lower_secondary")):

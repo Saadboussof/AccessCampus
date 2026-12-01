@@ -1,9 +1,32 @@
 import { context, build } from 'esbuild';
-import { copyFile, mkdir } from 'node:fs/promises';
+import { readFile, rename, writeFile } from 'node:fs/promises';
+import { basename } from 'node:path';
+
+const template = await readFile('index.html', 'utf8');
+
+const publishShell = {
+  name: 'publish-shell',
+  setup(build) {
+    build.onEnd(async ({ errors, metafile }) => {
+      if (errors.length) return;
+      const outputs = Object.keys(metafile.outputs);
+      const script = outputs.find(path => path.endsWith('.js'));
+      const styles = metafile.outputs[script]?.cssBundle;
+      if (!styles) throw new Error('The dashboard build must emit JavaScript and CSS.');
+      const html = template.replace('APP_SCRIPT', '/assets/' + basename(script))
+        .replace('APP_STYLES', '/assets/' + basename(styles));
+      await writeFile('dist/index.html.tmp', html);
+      await rename('dist/index.html.tmp', 'dist/index.html');
+    });
+  },
+};
 
 const options = {
   entryPoints: ['src/main.jsx'],
-  outfile: 'dist/assets/app.js',
+  outdir: 'dist/assets',
+  entryNames: 'app-[hash]',
+  metafile: true,
+  plugins: [publishShell],
   bundle: true,
   format: 'esm',
   jsx: 'automatic',
@@ -13,8 +36,6 @@ const options = {
   loader: { '.png': 'dataurl' },
 };
 
-await mkdir('dist', { recursive: true });
-await copyFile('index.html', 'dist/index.html');
 if (process.argv.includes('--watch')) {
   const watcher = await context(options);
   await watcher.watch();

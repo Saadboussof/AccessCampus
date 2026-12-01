@@ -18,7 +18,8 @@ function category(key) {
 
 // Project once at zoom zero. Leaflet asks for only the tiles visible on screen.
 export function createStreetAtlas(rows) {
-  const features = rows.map(([kind, name, coords]) => {
+  const features = rows.map(([sourceKind, name, coords]) => {
+    const kind = sourceKind.replace(/^province:/, 'road:');
     const bounds = new L.Bounds();
     const points = coords.map(([lon, lat]) => {
       const point = L.CRS.EPSG3857.latLngToPoint(L.latLng(lat, lon), 0);

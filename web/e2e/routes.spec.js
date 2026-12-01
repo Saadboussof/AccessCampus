@@ -1,96 +1,93 @@
 import { expect, test } from '@playwright/test';
 import { readFile } from 'node:fs/promises';
 
-test('opens a geographic terrain map and changes the nearest walking route', async ({ page }) => {
-  const errors = [];
-  page.on('pageerror', (error) => errors.push(error.message));
+// Load the provincial basemap and exercise several map interactions in each scenario.
+test.setTimeout(60000);
+const mapExpect = expect.configure({timeout:15000});
+
+test('loads the current assets at the commune map address', async ({page}) => {
+  const response = await page.goto('/?view=sectors');
+  expect(response.headers()['cache-control']).toBe('no-store');
+  await expect(page.locator('script[type=module]')).toHaveAttribute('src', /^\/assets\/app-[A-Z0-9]+\.js$/);
+  await expect(page.locator('link[rel=stylesheet]')).toHaveAttribute('href', /^\/assets\/app-[A-Z0-9]+\.css$/);
+  await expect(page.getByRole('heading',{name:'Communes and schools'})).toBeVisible();
+  await expect(page.locator('path.commune-shape')).toHaveCount(49);
+});
+
+test('keeps the walking map visible if a result is missing from the catalog', async ({page}) => {
+  await page.route('**/api/v1/atlas/nearby/**', async route => {
+    const response = await route.fetch();
+    const json = await response.json();
+    if (!new URL(route.request().url()).searchParams.has('school_id')) {
+      json.items.unshift({school_id:'missing-school',level:'primary',status:'ok',distance_m:1});
+    }
+    await route.fulfill({response,json});
+  });
   await page.goto('/');
-  await expect(page.getByRole('heading', { name: 'School route planner' })).toBeVisible();
-  const line = page.locator('path.walking-path');
-  await expect(line).toBeVisible();
-  await expect(page.locator('canvas.leaflet-tile-loaded').first()).toBeVisible();
-  await expect.poll(() => page.locator('.atlas-relief').evaluate((img) => img.naturalWidth)).toBeGreaterThan(200);
-  await expect(page.locator('.journey-stops li').last()).toContainText(/school/i);
-  const original = await line.getAttribute('d');
-  await page.getByLabel('Starting place', {exact:true}).selectOption({label:'Taounate'});
-  await expect(line).not.toHaveAttribute('d', original);
-  await expect(page.locator('.journey-stops li').first()).toContainText('Taounate');
-  await page.getByLabel('School level').selectOption('lycee');
-  await expect(page.locator('.journey-stops li').last()).toContainText('Ibn Sina');
-  await page.getByRole('button', { name:'Fit route' }).click();
-  await page.getByLabel('Starting place', {exact:true}).selectOption({label:'Aïchtoum'});
-  await expect(page.getByRole('heading', {name:'No mapped walking route'})).toBeVisible();
-  await expect(line).toHaveCount(0);
+  await expect(page.getByRole('alert')).toContainText('Some school records changed');
+  await expect(page.getByRole('heading',{name:'School route planner'})).toBeVisible();
+  await expect(page.locator('path.walking-path')).toBeVisible();
+});
+
+test('opens the provincial directory at the previous demo address and selects municipal polygons', async ({page}) => {
+  await page.goto('/?view=demo');
+  await expect(page.getByRole('heading',{name:'Communes and schools'})).toBeVisible();
+  await expect(page.locator('path.commune-shape')).toHaveCount(49);
+  const commune=page.getByLabel('Commune',{exact:true}), level=page.getByLabel('School level');
+  await expect(commune.locator('option')).toHaveCount(50);
+  await commune.selectOption({label:'Taounate'});
+  const rows=page.getByRole('region',{name:'School directory results'}).getByRole('button');
+  for(const value of ['primary','college','lycee']) {
+    await level.selectOption(value);
+    await expect(rows.first()).toContainText('Taounate');
+  }
+  await page.getByLabel('School search').fill('Ibn Sina');
+  await expect(rows).toHaveCount(1);
+  await rows.first().click();
+  await page.getByRole('link',{name:/walking route to this school/}).click();
+  await mapExpect(page.getByRole('region',{name:'Selected walking route'})).toContainText('Ibn Sina');
+  await expect(page.locator('path.walking-path')).toBeVisible();
+});
+
+test('filters walking routes under all three levels and selects alternatives', async ({page}) => {
+  const errors=[]; page.on('pageerror', e=>errors.push(e.message));
+  const catalog=await (await page.request.get('/api/v1/atlas')).json();
+  const origin=catalog.origins.find(p=>p.id===catalog.default_origin);
+  await page.goto('/');
+  const rows=page.getByRole('region',{name:'Nearby schools'}).getByRole('button');
+  await mapExpect(rows).toHaveCount(catalog.schools.length);
+  await expect(page.locator('path.walking-path')).toBeVisible();
+  await page.getByLabel('School sector',{exact:true}).selectOption('same');
+  for(const level of ['primary','college','lycee']) {
+    await page.getByLabel('School level').selectOption(level);
+    await expect(rows).toHaveCount(catalog.schools.filter(s=>s.area_id===origin.area_id && s.level===level).length);
+    await expect(page.locator('path.walking-path')).toBeVisible();
+  }
+  await page.getByLabel('School level').selectOption('all');
+  await rows.nth(1).click();
+  await expect(rows.nth(1)).toHaveAttribute('aria-pressed','true');
+  await page.getByLabel('Show all routes').check();
+  await expect(page.locator('path.alternate-walk').first()).toBeVisible();
+  await page.getByLabel('School search').fill('no such school');
+  await expect(rows).toHaveCount(0);
+  await expect(page.locator('path.walking-path, path.alternate-walk')).toHaveCount(0);
+  await page.getByLabel('Starting sector').selectOption({label:'Bouadel'});
+  await expect(page.getByLabel('School sector',{exact:true}).locator('option:checked')).toContainText('Bouadel');
   expect(errors).toEqual([]);
 });
 
-test('shows online tiles, then returns to the offline map on a tile error on mobile', async ({ page }) => {
+test('shows online tiles and returns to its local map on a mobile tile error', async ({page}) => {
   await page.setViewportSize({width:390,height:844});
-  const png = await readFile(new URL('../../data/atlas/relief.png', import.meta.url));
-  await page.route('https://tile.openstreetmap.org/**', (r) => r.fulfill({contentType:'image/png',body:png}));
+  const png=await readFile(new URL('../../data/atlas/relief.png',import.meta.url));
+  await page.route('https://tile.openstreetmap.org/**',r=>r.fulfill({contentType:'image/png',body:png}));
   await page.goto('/');
-  await expect(page.locator('.walking-path')).toBeVisible();
   await page.getByRole('button',{name:'Street map'}).click();
   await expect(page.locator('img.leaflet-tile-loaded').first()).toBeVisible();
   await page.getByRole('button',{name:'Terrain',exact:true}).click();
   await page.unroute('https://tile.openstreetmap.org/**');
-  await page.route('https://tile.openstreetmap.org/**', (r) => r.abort());
+  await page.route('https://tile.openstreetmap.org/**',r=>r.abort());
   await page.getByRole('button',{name:'Street map'}).click();
   await expect(page.getByText('Street tiles unavailable.',{exact:false})).toBeVisible();
-  await expect(page.locator('.walking-path')).toBeVisible();
-  await expect(page.getByRole('button',{name:'Terrain',exact:true})).toHaveAttribute('aria-pressed','true');
-  expect(await page.locator('body').evaluate((body) => body.scrollWidth)).toBeLessThanOrEqual(390);
-});
-
-test('lists every matching school and updates the route, distance limit and origin area', async ({page}) => {
-  await page.goto('/');
-  const rows=page.getByRole('region',{name:'Nearby schools'}).getByRole('button');
-  await expect(rows).toHaveCount(6);
-  await expect(rows.first()).toContainText('6.27 km');
-  await rows.nth(1).click();
-  await expect(page.getByRole('region',{name:'Selected walking route'})).toContainText('6.84');
-  await page.getByLabel('Show all routes').check();
-  await expect(page.locator('path.alternate-walk')).toHaveCount(5);
-  await page.getByLabel('Maximum distance').selectOption('10000');
-  await expect(rows).toHaveCount(4);
-  await expect(page.locator('path.alternate-walk')).toHaveCount(3);
-  await page.getByLabel('School search').fill('al wahda');
-  await expect(rows).toHaveCount(1);
-  await expect(page.locator('path.alternate-walk')).toHaveCount(0);
-  await page.getByLabel('Starting sector').selectOption({label:'Bouadel'});
-  await expect(page.getByLabel('Starting place',{exact:true})).toHaveValue('node/860435190');
-  await expect(rows).toHaveCount(0);
-  await expect(page.locator('path.walking-path')).toHaveCount(0);
-  await page.getByLabel('Maximum distance').selectOption('');
-  await expect(rows).toHaveCount(1);
   await expect(page.locator('path.walking-path')).toBeVisible();
-});
-
-test('restricts schools and map lines to the chosen sector', async ({page}) => {
-  await page.goto('/');
-  const schools = page.getByRole('region', {name: 'Nearby schools'});
-  const rows = schools.getByRole('button');
-  const sector = page.getByLabel('School sector', {exact: true});
-  const route = page.getByRole('region', {name: 'Selected walking route'});
-  await page.getByLabel('Starting place', {exact: true}).selectOption({label: 'Douar Al Onsar'});
-  await expect(rows.first()).toContainText('Douar Broumyine');
-  await expect(rows.first()).toContainText('Bouadel');
-  await sector.selectOption({label: 'My sector · Taounate'});
-  await expect(rows).toHaveCount(4);
-  await expect(rows.first()).toContainText('Ecole Hay Elamal');
-  await expect(route).toContainText('9.41 km');
-  await page.getByLabel('Show all routes').check();
-  await expect(page.locator('path.alternate-walk')).toHaveCount(3);
-
-  await page.getByLabel('Starting sector').selectOption({label: 'Bouadel'});
-  await expect(sector.locator('option:checked')).toHaveText('My sector · Bouadel');
-  await expect(rows).toHaveCount(1);
-  await expect(rows.first()).toContainText('Douar Broumyine');
-  await page.getByLabel('School level').selectOption('college');
-  await expect(schools.getByRole('status')).toHaveText('No schools in Bouadel match these filters.');
-  await expect(page.locator('path.walking-path, path.alternate-walk')).toHaveCount(0);
-
-  await sector.selectOption({label: 'Taounate'});
-  await expect(rows).toHaveCount(2);
-  await expect(route).toContainText('Taounate');
+  expect(await page.locator('body').evaluate(el=>el.scrollWidth)).toBeLessThanOrEqual(390);
 });

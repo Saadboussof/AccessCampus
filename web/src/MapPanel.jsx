@@ -4,18 +4,20 @@ import 'leaflet/dist/leaflet.css';
 import { colors, displayName, distance, endpoint, useResource } from './data.js';
 import { createStreetAtlas, latLng, safeText } from './streetAtlas.js';
 
-const palette = ['#296c61','#67549b','#986927','#547085','#ac5f51','#477f98','#738528'];
+import { communeLayer } from './communeLayer.js';
+
 const pos = item => latLng(item.geometry.coordinates);
 
-export function MapPanel({ sectors, origins, schools, sectorId, origin, school, showAll, focus, onSelectOrigin, onSelectSchool }) {
+export function MapPanel({ origins, schools, sectorId, origin, school, showAll, focus, onSelectOrigin, onSelectSchool }) {
   const element = useRef(null), instance = useRef(null);
   const base = useResource(endpoint('atlas/basemap'));
   const overview = useRef(null);
+  const boundaries=useResource(endpoint('atlas/communes'));
 
   useEffect(() => {
     const map = L.map(element.current,{zoomControl:false,scrollWheelZoom:false,zoomSnap:0.25}).setView([34.52,-4.55],10);
     map.attributionControl.setPrefix(false);
-    map.attributionControl.addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>');
+    map.attributionControl.addAttribution('Â© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>');
     L.control.zoom({position:'bottomright'}).addTo(map);
     L.control.scale({position:'bottomleft',imperial:false}).addTo(map);
     instance.current = map;
@@ -28,17 +30,13 @@ export function MapPanel({ sectors, origins, schools, sectorId, origin, school, 
     return ()=>layer.remove();
   },[base.data]);
   useEffect(()=>{
-    const map=instance.current, layer=L.layerGroup().addTo(map);
-    const visible=sectors.filter(s=>!sectorId || sectorId===s.id);
-    sectors.forEach((sector,i)=>{
-      const active=!sectorId || sector.id===sectorId;
-      L.geoJSON(sector,{style:{color:palette[i%palette.length], weight:active?2:1, fillOpacity:active?0.13:0.025, dashArray:'6 4'}})
-        .bindTooltip(safeText(displayName(sector.properties.name)),{permanent:active,direction:'center',className:'sector-label'}).addTo(layer);
-    });
-    overview.current=L.geoJSON(visible).getBounds();
+    const map=instance.current;
+    if (!boundaries.data) return;
+
+    overview.current=sectorId && origins.length ? L.latLngBounds(origins.map(pos)) : L.geoJSON(boundaries.data).getBounds();
     if (overview.current.isValid()) map.fitBounds(overview.current,{padding:[26,25],maxZoom:14,animate:false});
-    return ()=>layer.remove();
-  },[sectors,sectorId]);
+    return communeLayer(map,boundaries.data,{overview:true});
+  },[boundaries.data,sectorId,origins]);
   useEffect(()=>{
     const map=instance.current, layer=L.layerGroup().addTo(map);
     if (origin && showAll) {
@@ -63,7 +61,7 @@ export function MapPanel({ sectors, origins, schools, sectorId, origin, school, 
       const active=s.id===school?.id;
       L.circleMarker(pos(s),{className:active?'demo-active-school':'demo-school',radius:active?8:5.5,color:active?'#16335f':'white',
         weight:active?3:1.8,fillColor:colors[s.cycle],fillOpacity:1})
-        .bindTooltip(safeText(s.title+' · '+distance(s.distance_m))).on('click',()=>onSelectSchool(s.id)).addTo(layer);
+        .bindTooltip(safeText(s.title+' Â· '+distance(s.distance_m))).on('click',()=>onSelectSchool(s.id)).addTo(layer);
     }
     return ()=>layer.remove();
   },[origin,origins,schools,school,showAll,onSelectOrigin,onSelectSchool]);
@@ -74,8 +72,8 @@ export function MapPanel({ sectors, origins, schools, sectorId, origin, school, 
     instance.current.fitBounds(L.latLngBounds([pos(origin),...endpoints.map(pos)]),{padding:[36,32],maxZoom:14,animate:false});
   },[origin,school,schools,focus,showAll]);
   return <div className="atlas-map-frame demo-map-frame">
-    <div className="atlas-toolbar"><button className="fit-button" onClick={()=>{if (overview.current?.isValid()) instance.current.fitBounds(overview.current,{padding:[24,24],maxZoom:14});}}>Fit sectors</button></div>
-    <div className="atlas-map demo-map" ref={element} role="region" aria-label="Map of simulated sectors and distances"/>
+    <div className="atlas-toolbar"><button className="fit-button" onClick={()=>{if (overview.current?.isValid()) instance.current.fitBounds(overview.current,{padding:[24,24],maxZoom:14});}}>Fit map</button></div>
+    <div className="atlas-map demo-map" ref={element} role="region" aria-label="Map of commune boundaries and simulated distances"/>
     {base.error && <p className="map-notice" role="status">Geographic background unavailable.</p>}
   </div>;
 }

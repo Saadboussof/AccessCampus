@@ -27,7 +27,7 @@ export function useResource(url) {
     const controller = new AbortController();
     async function load() {
       try {
-        const response = await fetch(url, { signal: controller.signal });
+        const response = await fetch(url, { signal: controller.signal, cache: 'no-cache' });
         if (!response.ok) throw new Error(`Request failed (HTTP ${response.status})`);
         setState({ url, data: await response.json() });
       } catch (error) {

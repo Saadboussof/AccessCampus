@@ -1,0 +1,111 @@
+{
+  "release": "2026-11-18.0",
+  "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00005-e25dbd2b-28db-5594-82f8-cca5c9f74641-c000.zstd.parquet",
+  "license_url": "https://cdla.dev/permissive-2-0/",
+  "points": [
+    {
+      "id": "overture/3354f500-70bb-4806-b43f-24c3d0ec2886",
+      "registry_id": "menps-college-2094",
+      "location_name": "الثانوية الاعدادية الحسن الثاني - مكانسة",
+      "point": [
+        -5.44744,
+        34.32279
+      ],
+      "source_record_id": "117451947918393",
+      "provider": "meta",
+      "license": "CDLA-Permissive-2.0",
+      "confidence": 0.5515
+    },
+    {
+      "id": "overture/01deb69a-86e1-48b6-b1a0-7a17490da98e",
+      "registry_id": "menps-lycee-1409",
+      "location_name": "ثانوية ابن خلدون التأهيلية - مديرية تاونات",
+      "point": [
+        -5.21547,
+        34.367432
+      ],
+      "source_record_id": "214209671772650",
+      "provider": "meta",
+      "license": "CDLA-Permissive-2.0",
+      "confidence": 0.5206
+    },
+    {
+      "id": "overture/065c54c1-1954-477b-b389-14605e5b5739",
+      "registry_id": "menps-lycee-1420",
+      "location_name": "ثانوية الإمام الغزالي التأهيلية تافرانت",
+      "point": [
+        -5.12346,
+        34.65405
+      ],
+      "source_record_id": "154134117774952",
+      "provider": "meta",
+      "license": "CDLA-Permissive-2.0",
+      "confidence": 0.6822
+    },
+    {
+      "id": "overture/4c942f96-b4a5-4467-8a2c-91f8b0d45177",
+      "registry_id": "menps-college-2095",
+      "location_name": "ثانوية مولاي عبد الكريم الاعدادية -مديرية تاونات",
+      "point": [
+        -5.242277,
+        34.485275
+      ],
+      "source_record_id": "276699752187492",
+      "provider": "meta",
+      "license": "CDLA-Permissive-2.0",
+      "confidence": 0.5315
+    },
+    {
+      "id": "overture/3ea7f953-80ae-4ac3-b947-764aa52b474c",
+      "registry_id": "menps-primary-5574",
+      "location_name": "مجموعة مدارس النقلة",
+      "point": [
+        -4.891079,
+        34.705029
+      ],
+      "source_record_id": "554672254554097",
+      "provider": "meta",
+      "license": "CDLA-Permissive-2.0",
+      "confidence": 0.6859
+    },
+    {
+      "id": "overture/1353a3e2-e270-49a7-9b85-492da66405c5",
+      "registry_id": "menps-college-2085",
+      "location_name": "ثانوية سيدي المخفي الإعدادية",
+      "point": [
+        -4.78714,
+        34.60295
+      ],
+      "source_record_id": "101668145229161",
+      "provider": "meta",
+      "license": "CDLA-Permissive-2.0",
+      "confidence": 0.5457
+    },
+    {
+      "id": "overture/ad75c068-b05f-46c9-ae53-7e7cbcacf0f1",
+      "registry_id": "menps-primary-5673",
+      "location_name": "م.م.مساسة",
+      "point": [
+        -4.5343,
+        34.28009
+      ],
+      "source_record_id": "198132956718175",
+      "provider": "meta",
+      "license": "CDLA-Permissive-2.0",
+      "confidence": 0.6042
+    },
+    {
+      "id": "overture/ccbb0792-da88-4039-9e01-85907c8cdaac",
+      "registry_id": "menps-lycee-1429",
+      "location_name": "ثانوية ابن حزم التأهيلية",
+      "point": [
+        -4.50255,
+        34.167482
+      ],
+      "source_record_id": "111602475084670",
+      "provider": "meta",
+      "license": "CDLA-Permissive-2.0",
+      "confidence": 0.5734
+    }
+  ]
+}
