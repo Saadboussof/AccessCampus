@@ -8,14 +8,14 @@ export function Field({ id, label, children }) {
 
 export function CycleSelect({ id, value, onChange, allowAll = false }) {
   return <select id={id} value={value} onChange={(event) => onChange(event.target.value)}>
-    {allowAll && <option value="">All cycles</option>}
+    {allowAll && <option value="">Tous les cycles</option>}
     {cycleOptions.map(([key, label]) => <option key={key} value={key}>{label}</option>)}
   </select>;
 }
 
 export function SectorSelect({ id, value, onChange, sectors, allowAll = false }) {
   return <select id={id} value={value} onChange={(event) => onChange(event.target.value)}>
-    {allowAll && <option value="">All sectors</option>}
+    {allowAll && <option value="">Tous les secteurs</option>}
     {sectors.map((item) => <option key={item.id} value={item.id}>{displayName(item.properties.name)}</option>)}
   </select>;
 }

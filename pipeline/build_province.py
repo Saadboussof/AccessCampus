@@ -12,6 +12,7 @@ from openpyxl import load_workbook
 from pipeline.build_atlas import write_json
 from pipeline.province_sources import GEOMETRY_URL, PBF_URL, digest
 from pipeline.province_network import build_network
+from pipeline.walking import metres
 
 ROOT = Path(__file__).resolve().parents[1]
 GEO_URL = "https://data.gov.ma/data/fr/dataset/ae610ab4-9300-41cd-876b-f66ff60cc05e/resource/6898670a-b11f-416a-8aa3-30692b2841a7/download/donnees-geoportail-open-data-2022.xlsx"
@@ -73,6 +74,30 @@ def build(cache, output):
                         "location_source":"Overture Maps / Meta, November 2026",
                         "source_url":"https://explore.overturemaps.org/?selected="+record["id"].split("/")[1]})
     sites = {s["id"]:s for s in schools}
+    etenma = json.loads((ROOT / "data/reference/etenma_school_points.json").read_bytes())
+    polygons_by_id = {f["id"]: polygon for f, polygon in zip(features, polygons)}
+    for record in etenma["points"]:
+        rid = record["registry_id"]
+        official = registry[rid]
+        point = record["point"]
+        if rid in links.values() or not polygons_by_id[official["area_id"]].covers(Point(point)):
+            raise ValueError("Duplicate or misplaced Etenma match: " + rid)
+        code = record["code"]
+        oid = record.get("osm_id", "etenma/" + code)
+        source_url = "https://www.etenma.com/carte_satellite.php?code_ecole=" + code
+        if "osm_id" in record:
+            school = sites[oid]
+            if oid in links or metres(school["point"], point) > 30:
+                raise ValueError("Conflicting Etenma to OSM match: " + oid)
+        else:
+            if oid in sites:
+                raise ValueError("Duplicate Etenma school: " + oid)
+            school = {"id": oid, "point": point, "area_id": official["area_id"]}
+            sites[oid] = school
+            schools.append(school)
+        school.update(name=official["name"], location_source=etenma["source"],
+                      location_name=record["location_name"], source_url=source_url)
+        links[oid] = rid
     if len(links.values()) != len(set(links.values())):
         raise ValueError("Duplicate registry cross-reference.")
     for oid, rid in links.items():
@@ -96,11 +121,12 @@ def build(cache, output):
     o = next((p for p in origins if p["id"]=="node/843853080"),None)
     if not o: raise ValueError("Missing default Taounate origin")
     areas = [{"id":f["id"], "name":f["properties"]["name_fr"]} for f in features]
-    catalog = {"snapshot":src["snapshot"], "source":"OpenStreetMap contributors, MENPS, MTNRA and Overture Maps", "license":"ODbL 1.0",
+    catalog = {"snapshot":src["snapshot"], "source":"OpenStreetMap contributors, MENPS, MTNRA, Overture Maps and Etenma", "license":"ODbL 1.0",
                "sources":[{"url":PBF_URL,"sha256":src["pbf_sha256"]},
                           {"url":GEOMETRY_URL,"sha256":src["boundary_sha256"]},
                           {"url":GEO_URL,"sha256":digest(filename)},
-                          {"url":supplement["url"],"release":supplement["release"],"license":"CDLA-Permissive-2.0"}],
+                          {"url":supplement["url"],"release":supplement["release"],"license":"CDLA-Permissive-2.0"},
+                          {"url":etenma["url"],"checked_on":etenma["checked_on"]}],
                "bounds":[min(g.bounds[0] for g in polygons),min(g.bounds[1] for g in polygons),
                          max(g.bounds[2] for g in polygons),max(g.bounds[3] for g in polygons)],
                "relief_bounds":PILOT, "areas":areas, "sector_aliases":{k:by_name[v] for k,v in ALIASES.items()},

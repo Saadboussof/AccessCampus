@@ -57,7 +57,7 @@ def create_app(database: str | None = None, web_dir: Path = WEB_DIST) -> FastAPI
         lifespan=lifespan,
         title="AccessCampus",
         version="0.1.0",
-        description="Taounate walking routes from OpenStreetMap and a separate synthetic PostGIS analysis.",
+        description="Itinéraires à pied dans la province de Taounate et analyse de démonstration sous PostGIS.",
     )
     app.include_router(atlas_router)
 
@@ -135,6 +135,11 @@ def create_app(database: str | None = None, web_dir: Path = WEB_DIST) -> FastAPI
                 AND (%(commune)s::text IS NULL OR commune_id = %(commune)s)
                 AND (
                     strpos(lower(name || ' ' || id), lower(%(q)s)) > 0 OR
+                    strpos(translate(lower(CASE
+                        WHEN name = 'College fictif sans position' THEN 'Collège sans coordonnées'
+                        WHEN name = 'Lycee fictif sans position' THEN 'Lycée sans coordonnées'
+                        ELSE replace(name, 'Etablissement fictif ', 'Établissement de démonstration ')
+                    END), 'éè', 'ee'), translate(lower(%(q)s), 'éè', 'ee')) > 0 OR
                     strpos(lower(CASE
                         WHEN name = 'College fictif sans position' THEN 'Lower secondary school without coordinates'
                         WHEN name = 'Lycee fictif sans position' THEN 'Upper secondary school without coordinates'

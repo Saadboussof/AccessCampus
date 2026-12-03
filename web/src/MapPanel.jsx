@@ -17,8 +17,8 @@ export function MapPanel({ origins, schools, sectorId, origin, school, showAll, 
   useEffect(() => {
     const map = L.map(element.current,{zoomControl:false,scrollWheelZoom:false,zoomSnap:0.25}).setView([34.52,-4.55],10);
     map.attributionControl.setPrefix(false);
-    map.attributionControl.addAttribution('Â© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>');
-    L.control.zoom({position:'bottomright'}).addTo(map);
+    map.attributionControl.addAttribution('© <a href="https://www.openstreetmap.org/copyright">les contributeurs d’OpenStreetMap</a>');
+    L.control.zoom({ position: 'bottomright', zoomInTitle: 'Zoom avant', zoomOutTitle: 'Zoom arrière' }).addTo(map);
     L.control.scale({position:'bottomleft',imperial:false}).addTo(map);
     instance.current = map;
     const resize = new ResizeObserver(()=>map.invalidateSize()); resize.observe(element.current);
@@ -61,7 +61,7 @@ export function MapPanel({ origins, schools, sectorId, origin, school, showAll, 
       const active=s.id===school?.id;
       L.circleMarker(pos(s),{className:active?'demo-active-school':'demo-school',radius:active?8:5.5,color:active?'#16335f':'white',
         weight:active?3:1.8,fillColor:colors[s.cycle],fillOpacity:1})
-        .bindTooltip(safeText(s.title+' Â· '+distance(s.distance_m))).on('click',()=>onSelectSchool(s.id)).addTo(layer);
+        .bindTooltip(safeText(s.title+' · '+distance(s.distance_m))).on('click',()=>onSelectSchool(s.id)).addTo(layer);
     }
     return ()=>layer.remove();
   },[origin,origins,schools,school,showAll,onSelectOrigin,onSelectSchool]);
@@ -72,8 +72,8 @@ export function MapPanel({ origins, schools, sectorId, origin, school, showAll, 
     instance.current.fitBounds(L.latLngBounds([pos(origin),...endpoints.map(pos)]),{padding:[36,32],maxZoom:14,animate:false});
   },[origin,school,schools,focus,showAll]);
   return <div className="atlas-map-frame demo-map-frame">
-    <div className="atlas-toolbar"><button className="fit-button" onClick={()=>{if (overview.current?.isValid()) instance.current.fitBounds(overview.current,{padding:[24,24],maxZoom:14});}}>Fit map</button></div>
-    <div className="atlas-map demo-map" ref={element} role="region" aria-label="Map of commune boundaries and simulated distances"/>
-    {base.error && <p className="map-notice" role="status">Geographic background unavailable.</p>}
+    <div className="atlas-toolbar"><button className="fit-button" onClick={()=>{if (overview.current?.isValid()) instance.current.fitBounds(overview.current,{padding:[24,24],maxZoom:14});}}>Recadrer la carte</button></div>
+    <div className="atlas-map demo-map" ref={element} role="region" aria-label="Carte des limites communales et des distances simulées"/>
+    {base.error && <p className="map-notice" role="status">Le fond de carte est indisponible.</p>}
   </div>;
 }

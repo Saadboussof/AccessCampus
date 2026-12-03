@@ -1,0 +1,348 @@
+{
+  "source": "Etenma",
+  "url": "https://www.etenma.com/delegation.php?code_del=555",
+  "checked_on": "2026-12-02",
+  "points": [
+    {
+      "code": "65014S01",
+      "registry_id": "menps-college-2091",
+      "location_name": "ثانوية الغوازي الإعدادية",
+      "source_commune": "الغوازي",
+      "point": [
+        -5.302823,
+        34.477189
+      ]
+    },
+    {
+      "code": "65025S01",
+      "registry_id": "menps-college-2087",
+      "location_name": "ثانوية تبودة الإعدادية",
+      "source_commune": "تبودة",
+      "point": [
+        -5.133293,
+        34.736312
+      ]
+    },
+    {
+      "code": "65045S01",
+      "registry_id": "menps-college-2111",
+      "location_name": "ثانوية بوعروس الإعدادية",
+      "source_commune": "بوعروس",
+      "point": [
+        -4.814855,
+        34.361125
+      ]
+    },
+    {
+      "code": "65050S01",
+      "registry_id": "menps-college-2115",
+      "location_name": "ثانوية اوطا بوعبان الإعدادية",
+      "source_commune": "اوطا بوعبان",
+      "point": [
+        -4.415949,
+        34.257354
+      ]
+    },
+    {
+      "code": "65109S02",
+      "registry_id": "menps-college-2070",
+      "location_name": "ثانوية القدس الإعدادية",
+      "source_commune": "قرية بامحمد",
+      "point": [
+        -5.20873,
+        34.360919
+      ]
+    },
+    {
+      "code": "65109S03",
+      "registry_id": "menps-college-2071",
+      "location_name": "ثانوية سيدي محمد المغراوي الإعدادية",
+      "source_commune": "قرية بامحمد",
+      "point": [
+        -5.20967,
+        34.365552
+      ]
+    },
+    {
+      "code": "65113P01",
+      "registry_id": "menps-primary-5543",
+      "location_name": "مجموعة مدارس عبد المالك السعدي",
+      "source_commune": "المكانسة",
+      "point": [
+        -5.447832,
+        34.316879
+      ]
+    },
+    {
+      "code": "65117P01",
+      "registry_id": "menps-primary-5548",
+      "location_name": "مجموعة مدارس الغوازي",
+      "source_commune": "الغوازي",
+      "point": [
+        -5.300265,
+        34.477301
+      ]
+    },
+    {
+      "code": "65117P02",
+      "registry_id": "menps-primary-5550",
+      "location_name": "مجموعة مدارس الدبيشات",
+      "source_commune": "الغوازي",
+      "point": [
+        -5.256523,
+        34.496591
+      ]
+    },
+    {
+      "code": "65117P05",
+      "registry_id": "menps-primary-5549",
+      "location_name": "مجموعة مدارس الخلط",
+      "source_commune": "الغوازي",
+      "point": [
+        -5.35808,
+        34.42947
+      ]
+    },
+    {
+      "code": "65305P03",
+      "registry_id": "menps-primary-5556",
+      "location_name": "مجموعة مدارس اولاد قرون",
+      "source_commune": "كلاز",
+      "point": [
+        -4.851934,
+        34.538015
+      ]
+    },
+    {
+      "code": "65307P01",
+      "registry_id": "menps-primary-5583",
+      "location_name": "مجموعة مدارس كيسان",
+      "source_commune": "كيسان",
+      "point": [
+        -5.097599,
+        34.59632
+      ]
+    },
+    {
+      "code": "65307P02",
+      "registry_id": "menps-primary-5584",
+      "location_name": "مجموعة مدارس بلبالة",
+      "source_commune": "كيسان",
+      "point": [
+        -5.05282,
+        34.577407
+      ]
+    },
+    {
+      "code": "65307P03",
+      "registry_id": "menps-primary-5585",
+      "location_name": "مجموعة مدارس الميزاب",
+      "source_commune": "كيسان",
+      "point": [
+        -5.011857,
+        34.596894
+      ]
+    },
+    {
+      "code": "65309P04",
+      "registry_id": "menps-primary-5564",
+      "location_name": "مجموعة مدارس العزيين",
+      "source_commune": "اورتزاغ",
+      "point": [
+        -4.996189,
+        34.564668
+      ]
+    },
+    {
+      "code": "65313P03",
+      "registry_id": "menps-primary-5575",
+      "location_name": "مجموعة مدارس الدكان",
+      "source_commune": "سيدي يحيى بني زروال",
+      "point": [
+        -5.02213,
+        34.700871
+      ]
+    },
+    {
+      "code": "65313P06",
+      "registry_id": "menps-primary-5514",
+      "location_name": "مدرسة أحمد الشريف",
+      "source_commune": "غفساي",
+      "point": [
+        -4.903081,
+        34.624995
+      ]
+    },
+    {
+      "code": "65511P03",
+      "registry_id": "menps-primary-5601",
+      "location_name": "مجموعة مدارس سيدي سوسان",
+      "source_commune": "بني وليد",
+      "point": [
+        -4.428802,
+        34.554192
+      ]
+    },
+    {
+      "code": "65511S02",
+      "registry_id": "menps-lycee-1425",
+      "location_name": "ثانوية خالد بن الوليد التأهيلية",
+      "source_commune": "بني وليد",
+      "point": [
+        -4.446642,
+        34.592557
+      ]
+    },
+    {
+      "code": "65519P05",
+      "registry_id": "menps-primary-5611",
+      "location_name": "مجموعة مدارس بني بربر",
+      "source_commune": "بوهودة",
+      "point": [
+        -4.521862,
+        34.692409
+      ]
+    },
+    {
+      "code": "65519S01",
+      "registry_id": "menps-college-2102",
+      "location_name": "ثانوية بوهودة الإعدادية",
+      "source_commune": "بوهودة",
+      "point": [
+        -4.558728,
+        34.590624
+      ]
+    },
+    {
+      "code": "65521P01",
+      "registry_id": "menps-primary-5632",
+      "location_name": "مجموعة مدارس المختار السوسي",
+      "source_commune": "فناسة باب الحيط",
+      "point": [
+        -4.393329,
+        34.62937
+      ]
+    },
+    {
+      "code": "65529P01",
+      "registry_id": "menps-primary-5519",
+      "location_name": "مجموعة مدارس كعب بن زهير",
+      "source_commune": "طهر السوق",
+      "point": [
+        -4.278773,
+        34.652292
+      ]
+    },
+    {
+      "code": "65529P06",
+      "registry_id": "menps-primary-5628",
+      "location_name": "مجموعة مدارس علي بن أبي طالب",
+      "source_commune": "تمضيت",
+      "point": [
+        -4.174338,
+        34.705102
+      ]
+    },
+    {
+      "code": "65529P07",
+      "registry_id": "menps-primary-5629",
+      "location_name": "مجموعة مدارس عمر بن الخطاب",
+      "source_commune": "تمضيت",
+      "point": [
+        -4.208843,
+        34.727556
+      ]
+    },
+    {
+      "code": "65529S01",
+      "registry_id": "menps-college-2075",
+      "location_name": "ثانوية أنوال الإعدادية",
+      "source_commune": "طهر السوق",
+      "point": [
+        -4.28469,
+        34.656744
+      ]
+    },
+    {
+      "code": "65531P03",
+      "registry_id": "menps-primary-5615",
+      "location_name": "مجموعة مدارس خلالفة",
+      "source_commune": "الخلالفة",
+      "point": [
+        -4.627469,
+        34.673486
+      ],
+      "osm_id": "way/280855693"
+    },
+    {
+      "code": "65705P01",
+      "registry_id": "menps-primary-5654",
+      "location_name": "مجموعة مدارس اولاد بوشتى",
+      "source_commune": "عين عائشة",
+      "point": [
+        -4.646315,
+        34.404505
+      ]
+    },
+    {
+      "code": "65705P07",
+      "registry_id": "menps-primary-5658",
+      "location_name": "مجموعة مدارس عين لقرع",
+      "source_commune": "عين عائشة",
+      "point": [
+        -4.606087,
+        34.377824
+      ]
+    },
+    {
+      "code": "65719P01",
+      "registry_id": "menps-primary-5639",
+      "location_name": "مجموعة مدارس سد إدريس الأول",
+      "source_commune": "واد جمعة",
+      "point": [
+        -4.75774,
+        34.166438
+      ]
+    },
+    {
+      "code": "65719P03",
+      "registry_id": "menps-primary-5637",
+      "location_name": "مجموعة مدارس عبد الرحيم بوعبيد",
+      "source_commune": "البسابسا",
+      "point": [
+        -4.711561,
+        34.27755
+      ]
+    },
+    {
+      "code": "65721P02",
+      "registry_id": "menps-primary-5674",
+      "location_name": "مجموعة مدارس اوطا بوعبان",
+      "source_commune": "اوطا بوعبان",
+      "point": [
+        -4.413723,
+        34.259222
+      ]
+    },
+    {
+      "code": "65725P04",
+      "registry_id": "menps-primary-5516",
+      "location_name": "مدرسة ابن رشد",
+      "source_commune": "تيسة",
+      "point": [
+        -4.669957,
+        34.296429
+      ]
+    },
+    {
+      "code": "65725S02",
+      "registry_id": "menps-lycee-1414",
+      "location_name": "ثانوية المنصور الذهبي التأهيلية",
+      "source_commune": "تيسة",
+      "point": [
+        -4.668155,
+        34.294758
+      ]
+    }
+  ]
+}

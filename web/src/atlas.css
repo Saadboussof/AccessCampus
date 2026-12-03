@@ -155,5 +155,7 @@ main.atlas-shell { color:#19363c; font-family:"Inter","Segoe UI",system-ui,sans-
 .directory-list button:hover,.directory-list button[aria-pressed=true] { background:#deedf1; }
 .directory-list small,.directory-list strong { display:block; }
 .directory-list small { color:#49646a; }
-.mapped-control { grid-column:1/-1; font-size:.83rem; }
+.mapped-control { display:flex; align-items:center; gap:8px; min-height:32px; font-size:.83rem; cursor:pointer; }
+.mapped-control input[type="checkbox"] { flex:none; width:16px; height:16px; min-height:0; margin:0; padding:0; accent-color:#147557; }
+.unlocated-swatch { width:18px; height:12px; background:#bfabd0; border:1.5px dashed #735586; border-radius:2px; }
 @media(max-width:760px){.province-map { min-height:400px; }.directory-list { max-height:190px; }.atlas-header-inner {flex-wrap:wrap;}}

@@ -32,8 +32,8 @@ export function RouteMap({ catalog, base, origin, school, route, rows, showAll, 
       scrollWheelZoom: false }).setView([34.53, -4.62], 13);
     mapRef.current = map;
     map.attributionControl.setPrefix(false);
-    map.attributionControl.addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>');
-    L.control.zoom({ position: 'bottomright' }).addTo(map);
+    map.attributionControl.addAttribution('© <a href="https://www.openstreetmap.org/copyright">les contributeurs d’OpenStreetMap</a>');
+    L.control.zoom({ position: 'bottomright', zoomInTitle: 'Zoom avant', zoomOutTitle: 'Zoom arrière' }).addTo(map);
     L.control.scale({ position: 'bottomleft', imperial: false, maxWidth: 100 }).addTo(map);
     const observer = new ResizeObserver(() => map.invalidateSize());
     observer.observe(element.current);
@@ -107,11 +107,11 @@ export function RouteMap({ catalog, base, origin, school, route, rows, showAll, 
   }, [origin, school, route, rows, showAll, onSelectSchool]);
 
   return <div className="atlas-map-frame">
-    <div className="atlas-toolbar"><div className="base-modes" role="group" aria-label="Basemap">
-      <button aria-pressed={mode === 'terrain'} onClick={() => { setMode('terrain'); setTileError(false); }}>Terrain</button>
-      <button aria-pressed={mode === 'streets'} onClick={() => { setMode('streets'); setTileError(false); }}>Street map</button>
-    </div><button className="fit-button" onClick={() => frame(mapRef.current, extent.current)} title="Fit selected route">⊙ <span>Fit route</span></button></div>
-    <div className="atlas-map" ref={element} role="region" aria-label="Geographic map of Taounate walking routes" />
-    {tileError && <p className="map-notice" role="status">Street tiles unavailable. Showing the local terrain map.</p>}
+    <div className="atlas-toolbar"><div className="base-modes" role="group" aria-label="Fond de carte">
+      <button aria-pressed={mode === 'terrain'} onClick={() => { setMode('terrain'); setTileError(false); }}>Relief</button>
+      <button aria-pressed={mode === 'streets'} onClick={() => { setMode('streets'); setTileError(false); }}>Plan des rues</button>
+    </div><button className="fit-button" onClick={() => frame(mapRef.current, extent.current)} title="Cadrer l’itinéraire sélectionné">⊙ <span>Cadrer l’itinéraire</span></button></div>
+    <div className="atlas-map" ref={element} role="region" aria-label="Carte des itinéraires à pied dans la province de Taounate" />
+    {tileError && <p className="map-notice" role="status">Le plan des rues est indisponible. La carte du relief local s’affiche.</p>}
   </div>;
 }
